@@ -199,6 +199,11 @@ body[data-v="pv"] .b-pv.g3{grid-template-columns:auto repeat(3,1fr)}
 #toast{position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:420px;margin:0 auto;background:#262626;color:#fff;border-radius:12px;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;z-index:40;font-size:14px}
 #toast[hidden]{display:none}#toast button{min-height:34px;padding:2px 14px;background:#444;color:#fff;border-color:#666}
 @media print{#toast{display:none!important}}
+.qv{font-family:'UthmanicWarsh','KFGQPC Warsh','Amiri Quran',Amiri,serif;font-size:1.12em;line-height:1}
+.vtb{display:flex;gap:6px;margin-top:6px}.vtb button{min-height:34px;padding:2px 12px;font-size:13px}
+.vpn{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;padding:8px;border:1px dashed var(--bd);border-radius:10px;align-items:center}.vpn[hidden]{display:none}
+.vm{min-width:44px;min-height:40px;padding:2px 8px;font-size:22px;font-family:'Amiri Quran',Amiri,serif}
+.vpn select{flex:1 1 150px;min-height:38px;width:auto}.vpn input{width:92px;min-height:38px}
 @media print{.bk,.pop{display:none!important}}
 @media print{
  .sheet{zoom:1!important;width:auto;height:auto;padding:0;margin:0;box-shadow:none;background:none;break-after:page;page-break-after:always}
@@ -209,9 +214,9 @@ body[data-v="pv"] .b-pv.g3{grid-template-columns:auto repeat(3,1fr)}
 </head>
 <body data-v="home">
 <div class="bar">
- <div class="bg b-home"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.15.0</span></div><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button></div>
+ <div class="bg b-home"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.16.0</span></div><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button></div>
  <div class="bg b-home"><button class="p bigb" data-a="newx"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> امتحان / فرض جديد</button></div>
- <div class="bg b-top"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.15.0</span></div><button class="ib" data-a="home" aria-label="الصفحة الرئيسية" title="الصفحة الرئيسية"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></button><button class="p pgb" data-a="newx">+ امتحان/فرض</button><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button><span class="tot"></span></div>
+ <div class="bg b-top"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.16.0</span></div><button class="ib" data-a="home" aria-label="الصفحة الرئيسية" title="الصفحة الرئيسية"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></button><button class="p pgb" data-a="newx">+ امتحان/فرض</button><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button><span class="tot"></span></div>
  <div class="bg b-nav nav">
   <button class="p tb" data-a="popen"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>إضافة</span></button>
   <button class="tb" id="nbq" data-a="view" data-v="ed"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>الأسئلة</span></button>
@@ -255,6 +260,7 @@ body[data-v="pv"] .b-pv.g3{grid-template-columns:auto repeat(3,1fr)}
     <label>خط الأسئلة<select data-s="qfont"><option value="">نفس خط الورقة</option><option value="Amiri">أميري</option><option value="Cairo">القاهرة</option><option value="Tajawal">تجوال</option><option value="Noto Naskh Arabic">نسخ</option><option value="Almarai">المراعي</option><option value="IBM Plex Sans Arabic">آي بي إم بلكس</option><option value="Noto Kufi Arabic">نوتو كوفي</option><option value="Scheherazade New">شهرزاد</option><option value="Lateef">لطيف</option><option value="Markazi Text">مركزي</option><option value="El Messiri">المسيري</option><option value="Reem Kufi">ريم كوفي</option><option value="Aref Ruqaa">عارف رقعة</option><option value="Mada">مدى</option></select></label>
     <label>خط عناوين الأسئلة والأجزاء<select data-s="tfont"><option value="">نفس خط الأسئلة</option><option value="Amiri">أميري</option><option value="Cairo">القاهرة</option><option value="Tajawal">تجوال</option><option value="Noto Naskh Arabic">نسخ</option><option value="Almarai">المراعي</option><option value="IBM Plex Sans Arabic">آي بي إم بلكس</option><option value="Noto Kufi Arabic">نوتو كوفي</option><option value="Scheherazade New">شهرزاد</option><option value="Lateef">لطيف</option><option value="Markazi Text">مركزي</option><option value="El Messiri">المسيري</option><option value="Reem Kufi">ريم كوفي</option><option value="Aref Ruqaa">عارف رقعة</option><option value="Mada">مدى</option></select></label>
     <label>علامة بداية السؤال<select data-s="qnum"><option value="dash">شرطة -</option><option value="num">رقم 1-</option><option value="none">بدون</option></select></label>
+    <label>أقواس الآية داخل الأسئلة<select data-s="vb"><option value="on">﴿ ﴾ ظاهرة</option><option value="off">بدون أقواس</option></select></label>
     <label>المسافة بين الإطار وأعلى الترويسة (مم)<input type="number" step="0.5" min="0" max="30" data-s="pt"></label>
     <label>حجم الخط<select data-s="size"><option value="10">10</option><option value="10.5">10.5</option><option value="11">11</option><option value="11.5">11.5</option><option value="12">12</option><option value="12.5">12.5</option><option value="13">13</option><option value="13.5">13.5</option><option value="14">14</option><option value="14.5">14.5</option><option value="15">15</option><option value="15.5">15.5</option><option value="16">16</option><option value="16.5">16.5</option><option value="17">17</option><option value="17.5">17.5</option><option value="18">18</option></select></label>
    </div>
@@ -347,7 +353,7 @@ function normS(d){
  d.ex.forEach(x=>{if(x.d==2){x.e=lat(x.e);x.cap=lat(x.cap)}(x.q||[]).forEach(q=>{if(q.y=='qr'){q.e=lat(q.e);q.cap=lat(q.cap)}})});
  const s=d.s=d.s||{};s.lab=s.lab||'التمرين|m';s.qfont=s.qfont||'';s.tfont=s.tfont||'';s.qnum=s.qnum||'dash';s.mode=s.mode||'q';s.ph=s.ph||PH();if(s.ph=='262')s.ph='safe';if(s.ph=='282'||s.ph=='286')s.ph='full';
  ['pa','pc'].forEach(p=>['t','r','b','l'].forEach(k=>{s[p+'_'+k]=s[p+'_'+k]||'5'}));
- s.sig=s.sig||'off';if(s.sigtxt==null)s.sigtxt='إمضاء الأستاذ(ة):';s.sigsz=s.sigsz||'s';s.sigimg=s.sigimg||'';s.ftr=s.ftr||'on';if(s.ftxt==null)s.ftxt='بالتوفيق والنجاح';s.pt=s.pt||'6';s.ansclr=s.ansclr||'#000000';s.frame=s.frame||'double';s.font=s.font||'Amiri';s.size=s.size||'13';
+ s.sig=s.sig||'off';if(s.sigtxt==null)s.sigtxt='إمضاء الأستاذ(ة):';s.sigsz=s.sigsz||'s';s.sigimg=s.sigimg||'';s.ftr=s.ftr||'on';if(s.ftxt==null)s.ftxt='بالتوفيق والنجاح';s.pt=s.pt||'6';s.ansclr=s.ansclr||'#000000';s.vb=s.vb||'on';s.frame=s.frame||'double';s.font=s.font||'Amiri';s.size=s.size||'13';
  return d}
 let S=null,ACTID=null;
 const $=s=>document.querySelector(s);
@@ -441,7 +447,7 @@ const linesHtml=q=>{const k=Math.min(30,Math.max(0,parseInt(q.ln)||0));return k&
 const qblock=(x,i)=>{const up=x.q||[];let k=0;
  const num=q=>isLine(q)?0:isIns(q)?-1:++k;
  const box=x.d==3?`<div class="hdb">${nl(x.e)}${(x.r||x.c)?`<div class="src">${x.r?'الراوي: '+esc(x.r):''}${x.r&&x.c?' — ':''}${x.c?'المصدر: '+esc(x.c):''}</div>`:''}</div>`:`<div class="qr">${x.pre?esc(x.pre)+' ':''}${esc(x.e)}${x.cap?`<div class="src">${esc(x.cap)}</div>`:''}</div>`;
- const upH=up.map(q=>{const n=num(q);return n==-1?`<div class="qq ins">${nl(q.x)}</div>`:qhtml(q,n,true).replace('class="qq','class="qq ins')}).join('');
+ const upH=up.map(q=>{const n=num(q);return n==-1?`<div class="qq ins">${nlq(q.x)}</div>`:qhtml(q,n,true).replace('class="qq','class="qq ins')}).join('');
  const upL=up.map(linesHtml).join('');
  return (upH+box).replace('class="','class="bgap ')+upL+'<div class="lns bsp"></div>'};
 const ansColor=()=>/^#[0-9a-f]{6}$/i.test(S.s.ansclr||'')?S.s.ansclr:'#000000';
@@ -458,11 +464,28 @@ function QB(i,x){const at=`data-e="${i}"`,so=(v)=>`<option value="${v}"${x.pre==
  return `<div class="sec" style="margin-bottom:12px"><div class="qh"><span>📖 سورة قرآنية</span>${MV(i)}</div><label>السورة<select ${at} data-k="su">${W.n.map((n,k)=>`<option value="${k+1}"${k+1==x.su?' selected':''}>${k+1}. ${esc(n)}</option>`).join('')}</select></label><div class="g"><label>من الآية<input type="number" min="1" ${at} data-k="fa" value="${esc(x.fa)}"></label><label>إلى الآية<input type="number" min="1" ${at} data-k="ta" value="${esc(x.ta)}"></label></div><label>عبارة قبل الآية<select ${at} data-k="pre">${so('')}${so('قال الله تعالى:')}${so('قال تعالى:')}</select></label><label>المصدر تحت النص<input ${at} data-k="cap" value="${esc(x.cap)}"></label><label>النص (يمكن تعديله)<textarea ${at} data-k="e">${esc(x.e)}</textarea></label>${BQ(i,x)}</div>`}
 function HD(i,j,q){const at=`data-e="${i}"`+(j==null?'':` data-q="${j}"`);
  return `<div class="sec" style="padding:8px"><label>ابحث في مكتبة الأحاديث (كلمة من الحديث أو رقمه)<input ${at} data-hs placeholder="مثال: النيات"></label><label>اقتراح حسب الطور (حسب طول الحديث فقط)<select ${at} data-hl><option value="">كل الأحاديث</option><option value="1">ابتدائي (قصيرة)</option><option value="2">متوسط</option><option value="3">ثانوي (أطول)</option></select></label><div class="hres" id="hr-${i}-${j==null?'b':j}"></div></div>`+`<label>نص الحديث<textarea ${at} data-k="e">${esc(q.e)}</textarea></label><div class="g"><label>الراوي<input ${at} data-k="r" value="${esc(q.r)}"></label><label>المخرّج / المصدر<input ${at} data-k="c" value="${esc(q.c)}"></label></div>`}
+const VTB=(at,k)=>`<div class="vwrap"><div class="vtb"><button type="button" data-a="vbr" ${at} data-vk="${k}" title="قوسان للآية">{ }</button><button type="button" data-a="vmk" ${at} data-vk="${k}">علامات</button><button type="button" data-a="vq" ${at} data-vk="${k}">من المصحف</button></div><div class="vpn" hidden></div></div>`;
+const VMARKS=[['\u06D6','صلى'],['\u06D7','قلى'],['\u06D8','م'],['\u06D9','لا'],['\u06DA','ج'],['\u06DB','تعانق'],['\u06DC','س'],['\u0653','مد'],['\u0670','ألف خنجرية'],['\u06E1','سكون قرآني'],['\u06E2','ميم صغيرة'],['\u06E5','واو صغيرة'],['\u06E6','ياء صغيرة'],['\u06E7','ياء عليا'],['\u06E8','نون صغيرة'],['\u06EA','دائرة سفلى'],['\u06EB','دائرة عليا'],['\u06EC','دائرة مملوءة'],['\u06ED','ميم سفلى'],['\u06DD','نهاية آية'],['\u06DE','ربع الحزب'],['\u06E9','سجدة'],['\u064E','فتحة'],['\u064F','ضمة'],['\u0650','كسرة'],['\u0651','شدة'],['\u0652','سكون'],['\u064B','تنوين فتح'],['\u064C','تنوين ضم'],['\u064D','تنوين كسر']];
+const vsel=d=>'[data-e="'+d.e+'"]'+(d.q!==undefined?'[data-q="'+d.q+'"]':':not([data-q])')+'[data-k="'+d.vk+'"]';
+const vfield=d=>document.querySelector(vsel(d));
+function vsetval(f,v,pos){f.value=v;try{f.setSelectionRange(pos,pos)}catch(e){}f.focus();f.dispatchEvent(new Event('input',{bubbles:true}))}
+function vinsert(f,t){if(!f)return;const v=f.value,s=f.selectionStart==null?v.length:f.selectionStart,e=f.selectionEnd==null?s:f.selectionEnd;vsetval(f,v.slice(0,s)+t+v.slice(e),s+t.length)}
+function vbrace(f){if(!f)return;const v=f.value,s=f.selectionStart==null?v.length:f.selectionStart,e=f.selectionEnd==null?s:f.selectionEnd;
+ if(s!==e)vsetval(f,v.slice(0,s)+'{'+v.slice(s,e)+'}'+v.slice(e),e+2);else vsetval(f,v.slice(0,s)+'{}'+v.slice(s),s+1)}
+const insideBr=(v,pos)=>{const a=String(v).slice(0,pos);return a.split('{').length-a.split('}').length>0};
+function vverse(f,su,fa,ta){if(!f)return;const a=W.a[su]||[],x=Math.max(1,parseInt(fa)||1),y=Math.max(x,parseInt(ta)||x),t=a.slice(x-1,Math.min(y,a.length)).join(' ');if(!t){alert('تأكد من رقم الآية');return}
+ const pos=f.selectionStart==null?f.value.length:f.selectionStart;vinsert(f,insideBr(f.value,pos)?t:'{'+t+'}')}
+function vpanel(b,kind){const d=b.dataset,w=b.closest('.vwrap'),p=w.querySelector('.vpn');
+ if(!p.hidden&&p.dataset.k==kind){p.hidden=true;return}
+ const at='data-e="'+d.e+'"'+(d.q!==undefined?' data-q="'+d.q+'"':'')+' data-vk="'+d.vk+'"';
+ p.innerHTML=kind=='mk'?VMARKS.map(m=>`<button type="button" class="vm" data-a="vmark" ${at} data-ch="${m[0]}" title="${m[1]}">◌${m[0]}</button>`).join('')
+  :`<select class="vsu">${W.n.map((n,k)=>`<option value="${k+1}">${k+1}. ${esc(n)}</option>`).join('')}</select><input type="number" class="vfa" min="1" placeholder="من آية"><input type="number" class="vta" min="1" placeholder="إلى آية"><button type="button" class="p" data-a="vins" ${at}>إدراج</button>`;
+ p.dataset.k=kind;p.hidden=false}
 const QED0=(i,j,q)=>{const at=`data-e="${i}"`+(j<0?'':` data-q="${j}"`),jj=j<0?null:j;return `<div class="q"><div class="qh"><span>${qnumTxt(i,j)} <span class="badge">${T[q.y]||'سؤال'}</span></span><button class="x" data-a="delQ" ${at}>✕</button></div>
- <label>${(q.y=='sit'||q.y=='qr'||q.y=='hd')?'التعليمات (مثل: اشرح، استخرج، أعرب...)':q.y=='fill'?'النص (اكتب ___ مكان الفراغ)':'نص السؤال'}<textarea ${at} data-k="x">${esc(q.x)}</textarea></label>
- ${q.y=='mcq'?`<label>الاقتراحات (سطر لكل اقتراح)<textarea ${at} data-k="e">${esc(q.e)}</textarea></label>`:''}
+ <label>${(q.y=='sit'||q.y=='qr'||q.y=='hd')?'التعليمات (مثل: اشرح، استخرج، أعرب...)':q.y=='fill'?'النص (اكتب ___ مكان الفراغ)':'نص السؤال'}<textarea ${at} data-k="x">${esc(q.x)}</textarea></label>${VTB(at,'x')}
+ ${q.y=='mcq'?`<label>الاقتراحات (سطر لكل اقتراح)<textarea ${at} data-k="e">${esc(q.e)}</textarea></label>${VTB(at,'e')}`:''}
  ${q.y=='match'?MT(i,jj,q):''}
- ${q.y=='sit'?`<label>السند (نص أو معطيات)<textarea ${at} data-k="e">${esc(q.e)}</textarea></label>`:''}
+ ${q.y=='sit'?`<label>السند (نص أو معطيات)<textarea ${at} data-k="e">${esc(q.e)}</textarea></label>${VTB(at,'e')}`:''}
  ${q.y=='essay'?`<label>عدد الأسطر<input type="number" min="1" max="20" ${at} data-k="e" value="${esc(q.e||4)}"></label>`:''}${q.y=='qr'?QR(i,jj,q):''}${q.y=='hd'?HD(i,jj,q):''}${q.y=='tb'?TB(i,jj,q):''}<div class="g"><label>علامة السؤال<input type="number" step="0.25" min="0" ${at} data-k="pt" value="${esc(q.pt)}"></label>${q.y!='essay'?`<label>أسطر الإجابة على الورقة<input type="number" min="0" max="30" ${at} data-k="ln" value="${esc(q.ln||0)}"></label>`:''}</div><details${q.ans?' open':''}><summary style="cursor:pointer;color:var(--ac);font-size:13px">الإجابة النموذجية</summary><label>تظهر في ورقة الإجابة فقط<textarea ${at} data-k="ans">${esc(q.ans)}</textarea></label></details></div>`};
 const isLine=q=>q.y=='dl'||q.y=='bl';
 const WORDS=['التمرين','السؤال','الوضعية','المسألة','النشاط'],FEMW=['الوضعية','المسألة'];
@@ -511,24 +534,29 @@ function qhtml(q,n,nol){if(q.y=='dl'||q.y=='bl'){const c=Math.min(30,Math.max(1,
 const parseG=e=>String(e||'').split('\n').filter(l=>l.trim()||l.includes('|')).map(l=>l.split('|').map(s=>s.trim()));
 const gOf=q=>{if(!q.g){const g=parseG(q.e),c=Math.max(3,...g.map(r=>r.length));q.g=g.length?g.map(r=>Array.from({length:c},(_,k)=>r[k]||'')):[['العمود 1','العمود 2','العمود 3'],['','',''],['','','']]}return q.g};
 const mOf=q=>{if(!q.m){q.m=lines(q.e).map(l=>{const a=l.split('|').map(s=>s.trim());return [a[0]||'',a[1]||'']});if(!q.m.length)q.m=[['',''],['','']]}return q.m};
+const qt=s=>{s=String(s==null?'':s);const on=S.s.vb!='off';let out='',last=0,m;const re=/\{([^{}]*)\}/g;
+ while((m=re.exec(s))){out+=esc(s.slice(last,m.index));out+='<span class="qv">'+(on?'\uFD3F ':'')+esc(m[1].trim())+(on?' \uFD3E':'')+'</span>';last=m.index+m[0].length}
+ return out+esc(s.slice(last))};
+const nlq=s=>qt(s).replace(/\n/g,'<br>');
+const unb=s=>String(s==null?'':s).replace(/[{}]/g,'');
 function qhtml0(q,n){
- const nm=S.s.qnum=='none'?'':`<span class="num">${S.s.qnum=='num'?n+'-':'-'}</span> `,h=nm,iq=q.x?`<div>${S.s.qnum=='none'?'':'<span class="num">-</span> '}${nl(q.x)}</div>`:'';
- if(q.y=='mcq')return `<div class="qq">${h}${nl(q.x)}<div class="opts">${lines(q.e).map((o,k)=>`<div>${'أبجدهوزحط'[k]||k+1}) ${esc(o)}</div>`).join('')}</div></div>`;
- if(q.y=='sq')return `<div class="qq">${h}${nl(q.x)}</div>`;
- if(q.y=='tf')return `<div class="qq">${h}${nl(q.x)} <span style="white-space:nowrap"><i class="bx"></i>صح <i class="bx"></i>خطأ</span></div>`;
- if(q.y=='fill')return `<div class="qq">${h}${esc(q.x).replace(/_{3,}/g,'<span class="blank"></span>')}</div>`;
+ const nm=S.s.qnum=='none'?'':`<span class="num">${S.s.qnum=='num'?n+'-':'-'}</span> `,h=nm,iq=q.x?`<div>${S.s.qnum=='none'?'':'<span class="num">-</span> '}${nlq(q.x)}</div>`:'';
+ if(q.y=='mcq')return `<div class="qq">${h}${nlq(q.x)}<div class="opts">${lines(q.e).map((o,k)=>`<div>${'أبجدهوزحط'[k]||k+1}) ${qt(o)}</div>`).join('')}</div></div>`;
+ if(q.y=='sq')return `<div class="qq">${h}${nlq(q.x)}</div>`;
+ if(q.y=='tf')return `<div class="qq">${h}${nlq(q.x)} <span style="white-space:nowrap"><i class="bx"></i>صح <i class="bx"></i>خطأ</span></div>`;
+ if(q.y=='fill')return `<div class="qq">${h}${qt(q.x).replace(/_{3,}/g,'<span class="blank"></span>')}</div>`;
  if(q.y=='match'){const p=mOf(q),R=p.map(a=>a[0]),L=p.map(a=>a[1]||'').reverse();
-  return `<div class="qq">${h}${nl(q.x)}<div class="mt"><div>${R.map(r=>`<span>${esc(r)} <b class="d">●</b></span>`).join('')}</div><div>${L.map(r=>`<span><b class="d">●</b> ${esc(r)}</span>`).join('')}</div></div></div>`}
- if(q.y=='essay')return `<div class="qq">${h}${nl(q.x)}${'<div class="ln"></div>'.repeat(Math.min(20,Math.max(1,+q.e||4)))}</div>`;
- if(q.y=='sit')return `<div class="qq">${q.e?`<div class="sit"><b>السند:</b>\n${esc(q.e)}</div>`:''}${iq}</div>`;
+  return `<div class="qq">${h}${nlq(q.x)}<div class="mt"><div>${R.map(r=>`<span>${esc(r)} <b class="d">●</b></span>`).join('')}</div><div>${L.map(r=>`<span><b class="d">●</b> ${esc(r)}</span>`).join('')}</div></div></div>`}
+ if(q.y=='essay')return `<div class="qq">${h}${nlq(q.x)}${'<div class="ln"></div>'.repeat(Math.min(20,Math.max(1,+q.e||4)))}</div>`;
+ if(q.y=='sit')return `<div class="qq">${q.e?`<div class="sit"><b>السند:</b>\n${qt(q.e)}</div>`:''}${iq}</div>`;
  if(q.y=='tb'){const g=gOf(q),c=g[0].length,cell=v=>v?esc(v):'&nbsp;',ex=Array.from({length:Math.min(20,Math.max(0,+q.r||0))},()=>Array(c).fill(''));
-  return `<div class="qq">${h}${nl(q.x)}<table class="tb"><tr>${g[0].map(v=>`<th>${cell(v)}</th>`).join('')}</tr>${g.slice(1).concat(ex).map(r=>`<tr>${r.map(v=>`<td>${cell(v)}</td>`).join('')}</tr>`).join('')}</table></div>`}
+  return `<div class="qq">${h}${nlq(q.x)}<table class="tb"><tr>${g[0].map(v=>`<th>${cell(v)}</th>`).join('')}</tr>${g.slice(1).concat(ex).map(r=>`<tr>${r.map(v=>`<td>${cell(v)}</td>`).join('')}</tr>`).join('')}</table></div>`}
  if(q.y=='qr')return `<div class="qq"><div class="qr">${q.pre?esc(q.pre)+' ':''}${esc(q.e)}${q.cap?`<div class="src">${esc(q.cap)}</div>`:''}</div>${iq}</div>`;
  if(q.y=='hd')return `<div class="qq"><div class="hdb">${nl(q.e)}${(q.r||q.c)?`<div class="src">${q.r?'الراوي: '+esc(q.r):''}${q.r&&q.c?' — ':''}${q.c?'المصدر: '+esc(q.c):''}</div>`:''}</div>${iq}</div>`;
  return '';
 }
-const qlab=(q,n)=>{let s=(q.x||q.cap||T[q.y]||'').replace(/\s+/g,' ').trim();if(s.length>46)s=s.slice(0,46)+'…';return n+') '+s};
-const ansOf=q=>q.ans?nl(q.ans):(q.y=='match'?mOf(q).map(r=>esc(r[0])+' ↔ '+esc(r[1])).join('<br>'):'&nbsp;');
+const qlab=(q,n)=>{let s=unb(q.x||q.cap||T[q.y]||'').replace(/\s+/g,' ').trim();if(s.length>46)s=s.slice(0,46)+'…';return n+') '+s};
+const ansOf=q=>q.ans?nlq(q.ans):(q.y=='match'?mOf(q).map(r=>esc(r[0])+' ↔ '+esc(r[1])).join('<br>'):'&nbsp;');
 function ansHTML(){const h=S.h,dl=dateLine(),NUMS=flatNums();let need=true;
  const rows=S.ex.map((x,i)=>{if(x.d==4)return '';if(x.d==1){need=true;return partHTML(x,i)}
   if(x.d==2||x.d==3){const r=ablock(x,i);need=true;return r}
@@ -627,6 +655,11 @@ document.addEventListener('click',e=>{
  else if(a=='nxgo')nxGo()
  else if(a=='lexp')exportLib()
  else if(a=='addUp')addUp(d.e)
+ else if(a=='vbr')vbrace(vfield(d))
+ else if(a=='vmk')vpanel(b,'mk')
+ else if(a=='vq')vpanel(b,'q')
+ else if(a=='vmark')vinsert(vfield(d),d.ch)
+ else if(a=='vins'){const p=b.closest('.vpn');vverse(vfield(d),p.querySelector('.vsu').value,p.querySelector('.vfa').value,p.querySelector('.vta').value)}
  else if(a=='popen')openPop(d.e)
  else if(a=='padd')popAdd(d.k,d.y,d.w)
  else if(a=='fs'){let v=parseFloat(S.s.size)||13;v=Math.min(18,Math.max(10,v+(d.t=='+'?0.5:-0.5)));S.s.size=String(v);upd()}
@@ -663,14 +696,14 @@ $('#mic').addEventListener('pointerdown',e=>e.preventDefault());
 function loadSig(f){const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const m=600,k=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(im.width*k));c.height=Math.max(1,Math.round(im.height*k));c.getContext('2d').drawImage(im,0,0,c.width,c.height);S.s.sigimg=c.toDataURL('image/png');if(S.s.sig!='img')S.s.sig='img';ed();upd()};im.onerror=()=>alert('تعذّر قراءة الصورة');im.src=r.result};r.readAsDataURL(f)}
 document.addEventListener('change',e=>{const t=e.target;if(t&&t.id=='sigfile'&&t.files&&t.files[0]){loadSig(t.files[0]);t.value=''}});
 let ACT=-1;
-const itemLabel=i=>{const x=S.ex[i];if(x.d==2)return 'سورة — '+(W.n[x.su-1]||'');if(x.d==3)return 'حديث نبوي';if(x.d==1)return partLabel(x)||'جزء';if(x.d==4)return 'صفحة جديدة';if(x.d==6)return (T[x.y]||'سؤال')+(x.x?': '+String(x.x).slice(0,22):'');return hLabel(x)+(x.t?': '+x.t:'')};
+const itemLabel=i=>{const x=S.ex[i];if(x.d==2)return 'سورة — '+(W.n[x.su-1]||'');if(x.d==3)return 'حديث نبوي';if(x.d==1)return partLabel(x)||'جزء';if(x.d==4)return 'صفحة جديدة';if(x.d==6)return (T[x.y]||'سؤال')+(x.x?': '+unb(x.x).slice(0,22):'');return hLabel(x)+(x.t?': '+x.t:'')};
 function openPop(t){const bar=document.querySelector('.bar'),p=$('#addpop'),bt=bar.getBoundingClientRect().bottom;p.style.top=(bt+6)+'px';p.style.maxHeight='calc(100vh - '+(bt+18)+'px)';
  const w=(S.s.lab||'التمرين|m').split('|')[0].replace(/^ال/,''),hold=S.ex.map((x,i)=>i);
  const tg=t!=null&&t!==''?+t:(hold.includes(ACT)?ACT:(hold.length?hold[hold.length-1]:-1));
  $('#addto').innerHTML=hold.length?hold.map(i=>`<option value="${i}"${i==tg?' selected':''}>${esc(itemLabel(i))}</option>`).join(''):'<option value="-1">(بداية الامتحان)</option>';
  $('#pop-s').innerHTML=['السؤال','الجزء'].map((w,i)=>`<button${i==0?' class="p"':''} data-a="padd" data-k="h" data-w="${w}">${w}</button>`).join('');
  $('#pop-t').innerHTML='<button data-a="padd" data-k="qb">📖 سورة قرآنية</button><button data-a="padd" data-k="hb">📜 حديث نبوي</button>';
- $('#pop-q').innerHTML=TM.map(k=>`<button data-a="padd" data-k="q" data-y="${k}">${T[k]}</button>`).join('');
+ $('#pop-q').innerHTML=TM.map(k=>`<button data-a="padd" data-k="q" data-y="${k}">${T[k]}</button>`).join('')+'<button data-a="padd" data-k="qv">سؤال بآية</button>';
  $('#pop-l').innerHTML=['dl','bl'].map(k=>`<button data-a="padd" data-k="q" data-y="${k}">${T[k]}</button>`).join('')+'<button data-a="padd" data-k="pb">صفحة جديدة</button>';
  $('#addbk').hidden=false;p.hidden=false}
 const closePop=()=>{$('#addbk').hidden=true;$('#addpop').hidden=true};
@@ -682,12 +715,15 @@ function popAdd(k,y,w){const t=parseInt($('#addto').value),hasT=t>=0&&t<S.ex.len
  else if(k=='qb'){const b={d:2,su:'112',fa:'1',ta:'4',pre:'قال تعالى:',q:[]};fillQ(b);ni=ins(b)}
  else if(k=='hb')ni=ins({d:3,e:'',r:'',c:'',q:[]});
  else if(k=='pb')ni=ins({d:4});
+ else if(k=='qv')ni=ins(Object.assign({d:6},newQ('sq'),{x:'{}'}));
  else ni=ins(Object.assign({d:6},newQ(y)));
- ACT=ni;ed();upd();goEdit(ni,null)}
+ ACT=ni;ed();upd();goEdit(ni,null);
+ if(k=='qv'){try{const sec=$('#exs').children[ni],f=sec.querySelector('textarea[data-k="x"]'),vb=sec.querySelector('[data-a="vq"]');if(f)f.setSelectionRange(1,1);if(vb)vpanel(vb,'q')}catch(e){}}}
 function addUp(i){const x=S.ex[i];if(!x||!(x.d==2||x.d==3))return;x.q=x.q||[];x.q.push({y:'sq',x:'',up:'1',pt:'',ln:'0'});ACT=i;ed();upd();goEdit(i,x.q.length-1)}
 function addPage(){const at=(ACT>=0&&ACT<S.ex.length)?ACT+1:S.ex.length;S.ex.splice(at,0,{d:4});ACT=at;ed();upd();goEdit(at)}
 document.addEventListener('focusin',e=>{const c=e.target.closest&&e.target.closest('#exs>*');if(c)ACT=[...c.parentNode.children].indexOf(c)});
 document.addEventListener('keydown',e=>{if(e.key=='Escape')closePop()});
+document.addEventListener('pointerdown',e=>{if(e.target.closest&&e.target.closest('.vtb button,.vm'))e.preventDefault()});
 $('#addbk').addEventListener('click',closePop);
 let DP=null;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();DP=e;document.querySelectorAll('.instb').forEach(b=>b.style.display='')});

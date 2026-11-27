@@ -214,9 +214,9 @@ body[data-v="pv"] .b-pv.g3{grid-template-columns:auto repeat(3,1fr)}
 </head>
 <body data-v="home">
 <div class="bar">
- <div class="bg b-home"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.16.0</span></div><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button></div>
+ <div class="bg b-home"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.17.0</span></div><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button></div>
  <div class="bg b-home"><button class="p bigb" data-a="newx"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> امتحان / فرض جديد</button></div>
- <div class="bg b-top"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.16.0</span></div><button class="ib" data-a="home" aria-label="الصفحة الرئيسية" title="الصفحة الرئيسية"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></button><button class="p pgb" data-a="newx">+ امتحان/فرض</button><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button><span class="tot"></span></div>
+ <div class="bg b-top"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.17.0</span></div><button class="ib" data-a="home" aria-label="الصفحة الرئيسية" title="الصفحة الرئيسية"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></button><button class="p pgb" data-a="newx">+ امتحان/فرض</button><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button><span class="tot"></span></div>
  <div class="bg b-nav nav">
   <button class="p tb" data-a="popen"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>إضافة</span></button>
   <button class="tb" id="nbq" data-a="view" data-v="ed"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>الأسئلة</span></button>
@@ -249,6 +249,7 @@ body[data-v="pv"] .b-pv.g3{grid-template-columns:auto repeat(3,1fr)}
     <label>تعديل التاريخ الهجري<select data-h="hadj"><option value="0">بدون تعديل</option><option value="-1">يوم أقل (-1)</option><option value="1">يوم أكثر (+1)</option></select></label>
     <label>أسماء الأشهر الميلادية<select data-h="gm"><option value="dz">جانفي، فيفري، أفريل...</option><option value="ar">يناير، فبراير، أبريل...</option></select></label>
     <label>أو اكتب سطر التاريخ يدوياً<input data-h="datetxt"></label>
+    <label>معلومات التلميذ والعلامة<select data-h="stu"><option value="on">إظهار (الإجابة على الورقة)</option><option value="off">إخفاء (ورقة أسئلة فقط)</option></select></label>
    </div>
   </div>
  </div>
@@ -300,6 +301,7 @@ body[data-v="pv"] .b-pv.g3{grid-template-columns:auto repeat(3,1fr)}
    <div class="g"><label>المادة<input id="nx-subject"></label><label>المدة الزمنية<input id="nx-dur" list="durl"></label></div>
    <datalist id="durl"><option value="ساعة واحدة"><option value="ساعتان"><option value="ساعة ونصف"><option value="ثلاث ساعات"><option value="نصف ساعة"><option value="45 دقيقة"></datalist>
    <div class="g"><label>المستوى<select id="nx-level"></select></label><label>الشعبة / القسم<input id="nx-branch"></label></div>
+   <label>معلومات التلميذ والعلامة<select id="nx-stu"><option value="on">إظهار (الإجابة على الورقة)</option><option value="off">إخفاء (ورقة أسئلة فقط)</option></select></label>
    <span style="font-size:12px;color:var(--mut);line-height:1.8;display:block;margin-top:8px">يُحفظ الاختبار الحالي تلقائياً. ويُنسخ إلى الاختبار الجديد: المديرية والمؤسسة والسنة والمدة وكل إعدادات التنسيق، وتبقى الأسئلة فارغة.</span>
    <div class="add"><button class="p" data-a="nxgo">إنشاء الاختبار</button></div>
   </div>
@@ -349,7 +351,7 @@ function normS(d){
    let s=own0(x);for(let j=i+1;j<src.length;j++){const y=src[j];if(y.d==1||!y.d)break;if(y.d==2||y.d==3)s+=own0(y)}
    const hd=Object.assign({},x);delete hd.q;hd.p=s>0?String(r2(s)):(hd.p||'');o2.push(hd);(x.q||[]).forEach(q=>o2.push(Object.assign({d:6},q)))});
   d.ex=o2;d.v=2}
- d.h=d.h||{};d.h.date=d.h.date||'';d.h.datetxt=d.h.datetxt||'';d.h.hadj=d.h.hadj||'0';d.h.gm=d.h.gm||'dz';
+ d.h=d.h||{};d.h.stu=d.h.stu||'on';d.h.date=d.h.date||'';d.h.datetxt=d.h.datetxt||'';d.h.hadj=d.h.hadj||'0';d.h.gm=d.h.gm||'dz';
  d.ex.forEach(x=>{if(x.d==2){x.e=lat(x.e);x.cap=lat(x.cap)}(x.q||[]).forEach(q=>{if(q.y=='qr'){q.e=lat(q.e);q.cap=lat(q.cap)}})});
  const s=d.s=d.s||{};s.lab=s.lab||'التمرين|m';s.qfont=s.qfont||'';s.tfont=s.tfont||'';s.qnum=s.qnum||'dash';s.mode=s.mode||'q';s.ph=s.ph||PH();if(s.ph=='262')s.ph='safe';if(s.ph=='282'||s.ph=='286')s.ph='full';
  ['pa','pc'].forEach(p=>['t','r','b','l'].forEach(k=>{s[p+'_'+k]=s[p+'_'+k]||'5'}));
@@ -387,7 +389,7 @@ let HF='',UNDO=null,TT=null;
 function toast(msg,lab,fn){const t=$('#toast');t.innerHTML=`<span>${esc(msg)}</span>${lab?`<button id="tbtn">${esc(lab)}</button>`:''}`;t.hidden=false;t._fn=fn;clearTimeout(TT);TT=setTimeout(()=>{t.hidden=true},8000)}
 function loadExam(id){const d=rj('exam_'+id);if(!d)return false;S=applyDev(normS(d));ACTID=id;localStorage.setItem(AK,id);SY=0;ed();pv();return true}
 function openExam(id){if(id!=ACTID){save();if(!loadExam(id))return}go('ed')}
-function newExamData(o){const b=S||normS(DEF());return normS({h:Object.assign({},b.h,{kind:o.kind,subject:o.subject,level:o.level,branch:o.branch,dur:o.dur||b.h.dur||'',date:'',datetxt:'',hadj:'0'}),s:JSON.parse(JSON.stringify(b.s)),ex:[{w:'التمرين',n:'1',t:'',p:''}]})}
+function newExamData(o){const b=S||normS(DEF());return normS({h:Object.assign({},b.h,{kind:o.kind,subject:o.subject,level:o.level,branch:o.branch,dur:o.dur||b.h.dur||'',stu:o.stu||b.h.stu||'on',date:'',datetxt:'',hadj:'0'}),s:JSON.parse(JSON.stringify(b.s)),ex:[{w:'التمرين',n:'1',t:'',p:''}]})}
 function createExam(o){save();const d=newExamData(o),id=uid(),idx=getIdx();wj('exam_'+id,dataOf(d));idx.push(Object.assign({id,name:'',ts:Date.now()},metaOf(d)));wj(LK,idx);loadExam(id);go('ed')}
 function dupExam(id){save();const d=rj('exam_'+id),m=getIdx().find(e=>e.id==id);if(!d||!m)return;const nid=uid(),idx=getIdx();wj('exam_'+nid,d);idx.push(Object.assign({},m,{id:nid,name:titleOf(m)+' (نسخة)',ts:Date.now()}));wj(LK,idx);renderHome();toast('تم تكرار الاختبار')}
 function delExam(id){const idx=getIdx(),m=idx.find(e=>e.id==id);if(!m)return;UNDO={m,d:rj('exam_'+id)};
@@ -404,8 +406,8 @@ function renderHome(){const q=String(($('#hq')||{}).value||'').trim();let a=getI
  const l=$('#hlist');if(l)l.innerHTML=a.length?a.map(cardHtml).join(''):'<div class="empty">'+(getIdx().length?'لا توجد نتائج مطابقة.':'لا توجد اختبارات بعد.<br>اضغط «+ امتحان / فرض جديد» لإنشاء أول اختبار.')+'</div>';
  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',(c.dataset.f||'')==HF))}
 function prepNew(){const k=$('#nx-kind'),l=$('#nx-level');if(k&&!k.options.length){k.innerHTML=document.querySelector('[data-h="kind"]').innerHTML;l.innerHTML=document.querySelector('[data-h="level"]').innerHTML}
- k.value=S.h.kind;l.value=S.h.level;$('#nx-subject').value=S.h.subject||'';$('#nx-dur').value=S.h.dur||'';$('#nx-branch').value=S.h.branch||''}
-function nxGo(){createExam({kind:$('#nx-kind').value,subject:$('#nx-subject').value.trim(),level:$('#nx-level').value,branch:$('#nx-branch').value.trim(),dur:$('#nx-dur').value.trim()})}
+ k.value=S.h.kind;l.value=S.h.level;$('#nx-subject').value=S.h.subject||'';$('#nx-dur').value=S.h.dur||'';$('#nx-stu').value=S.h.stu||'on';$('#nx-branch').value=S.h.branch||''}
+function nxGo(){createExam({kind:$('#nx-kind').value,subject:$('#nx-subject').value.trim(),level:$('#nx-level').value,branch:$('#nx-branch').value.trim(),dur:$('#nx-dur').value.trim(),stu:$('#nx-stu').value})}
 function exportLib(){const arr=getIdx().map(m=>({id:m.id,name:m.name||'',ts:m.ts,data:rj('exam_'+m.id)})).filter(x=>x.data);if(!arr.length){alert('لا توجد اختبارات لتصديرها.');return}
  const u=URL.createObjectURL(new Blob([JSON.stringify({app:'exam-maker',v:2,exams:arr})],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download='exam-maker-exams.json';document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)}
 document.addEventListener('change',e=>{const t=e.target;if(!t||t.id!='lfile'||!t.files||!t.files[0])return;const r=new FileReader();
@@ -585,7 +587,7 @@ function examHTML(){const h=S.h,dl=dateLine();
  return `<div class="hd"><div class="r">الجمهورية الجزائرية الديمقراطية الشعبية</div><div class="m">وزارة التربية الوطنية</div></div>
  <div class="inf"><div><span>مديرية التربية لولاية: ${esc(h.dir)||'..........'}</span><span>المؤسسة: ${esc(h.school)||'..........'}</span><span>المستوى: ${esc(h.level)}</span></div><div style="text-align:left"><span>السنة الدراسية: ${esc(h.year)}</span><span>المدة: ${esc(h.dur)}</span>${h.branch?`<span>الشعبة: ${esc(h.branch)}</span>`:''}</div></div>
  <div class="ttl">${esc(h.kind)} في مادة ${esc(h.subject)}</div>${dl?`<div class="dt">${esc(dl)}</div>`:''}
- <div class="stu"><span>الاسم واللقب: ....................................</span><span>القسم: ..........</span><span>النقطة: <i class="pb"><b>/ 20</b></i></span></div>
+ ${h.stu=='off'?'':`<div class="stu"><span>الاسم واللقب: ....................................</span><span>القسم: ..........</span><span>النقطة: <i class="pb"><b>/ 20</b></i></span></div>`}
  ${(()=>{const NUMS=flatNums();return S.ex.map((x,i)=>x.d==2||x.d==3?qblock(x,i):x.d==4?'<div class="pgbrk"></div>':x.d==1?partHTML(x,i):x.d==6?qhtml(x,NUMS[i]||0):`<div class="exh"><span>${hLabel(x)}${x.t?': '+esc(x.t):''}</span><span>${cnt(hp(x))}</span></div>`).join('')})()}
  ${footHTML()}`}
 function mkAtoms(html){const t=document.createElement('div');t.innerHTML=html;const out=[];

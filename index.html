@@ -209,6 +209,13 @@ body[data-v="pv"] .b-pv.g3{grid-template-columns:auto repeat(3,1fr)}
 .vo{margin-top:calc(var(--fs,13pt)*.95);font-size:.8em;line-height:1.7}
 .vrow{grid-template-columns:1fr 1fr auto;align-items:end}.vrow .x{min-height:42px}
 .vc{font-size:17px;min-height:34px;min-width:0;padding:2px 10px}
+.qq.req{font-weight:700}
+.chk{flex-direction:row;align-items:center;gap:8px;font-size:14px;color:var(--ink)}.chk input{width:22px;min-height:22px;padding:0}
+.arow{grid-template-columns:26% 1fr 9% 9%}
+.arow.ah{grid-template-columns:26% 1fr 18%}
+.arow>div:nth-child(n+3){text-align:center;padding:2px 2px}
+.arow.ah>.ahm{padding:0}.ahm>div:first-child{padding:2px 4px;border-bottom:1.3px solid #000}
+.ahs{display:grid;grid-template-columns:1fr 1fr}.ahs span{padding:1px 2px;font-size:.85em;font-weight:400}.ahs span+span{border-inline-start:1.3px solid #000}
 @media print{.bk,.pop{display:none!important}}
 @media print{
  .sheet{zoom:1!important;width:auto;height:auto;padding:0;margin:0;box-shadow:none;background:none;break-after:page;page-break-after:always}
@@ -219,9 +226,9 @@ body[data-v="pv"] .b-pv.g3{grid-template-columns:auto repeat(3,1fr)}
 </head>
 <body data-v="home">
 <div class="bar">
- <div class="bg b-home"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.18.0</span></div><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button></div>
+ <div class="bg b-home"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.19.0</span></div><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button></div>
  <div class="bg b-home"><button class="p bigb" data-a="newx"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> امتحان / فرض جديد</button></div>
- <div class="bg b-top"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.18.0</span></div><button class="ib" data-a="home" aria-label="الصفحة الرئيسية" title="الصفحة الرئيسية"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></button><button class="p pgb" data-a="newx">+ امتحان/فرض</button><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button><span class="tot"></span></div>
+ <div class="bg b-top"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.19.0</span></div><button class="ib" data-a="home" aria-label="الصفحة الرئيسية" title="الصفحة الرئيسية"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></button><button class="p pgb" data-a="newx">+ امتحان/فرض</button><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button><span class="tot"></span></div>
  <div class="bg b-nav nav">
   <button class="p tb" data-a="popen"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>إضافة</span></button>
   <button class="tb" id="nbq" data-a="view" data-v="ed"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>الأسئلة</span></button>
@@ -459,12 +466,11 @@ const qblock=(x,i)=>{const up=x.q||[];let k=0;
  const voH=(()=>{const a=(x.vo||[]).filter(v=>String(v.w||'').trim());if(!a.length)return '';const sep=x.vsep=='–'?' – ':(x.vsep||'،')+' ';return '<div class="vo lns">'+a.map(v=>'<b>'+qt(String(v.w).trim())+'</b>: '+qt(String(v.m||'').trim())).join(sep)+'</div>'})();
  return (upH+box).replace('class="','class="bgap ')+voH+upL+'<div class="lns bsp"></div>'};
 const ansColor=()=>/^#[0-9a-f]{6}$/i.test(S.s.ansclr||'')?S.s.ansclr:'#000000';
-const ahead='<div class="arow ah"><div>السؤال</div><div>الإجابة النموذجية</div><div>العلامة</div></div>';
+const ahead='<div class="arow ah"><div>السؤال</div><div>الإجابة النموذجية</div><div class="ahm"><div>العلامة</div><div class="ahs"><span>جزئية</span><span>المجموع</span></div></div></div>';
 const arows=qs=>(qs||[]).filter(q=>!isLine(q)).map((q,j)=>`<div class="arow"><div>${esc(qlab(q,j+1))}</div><div style="color:${ansColor()}">${ansOf(q)}</div><div>${q.pt?esc(q.pt):''}</div></div>`).join('')||'<div class="arow"><div>&nbsp;</div><div></div><div></div></div>';
-const arowN=(q,n)=>`<div class="arow"><div>${esc(qlab(q,n))}</div><div style="color:${ansColor()}">${ansOf(q)}</div><div>${q.pt?esc(q.pt):''}</div></div>`;
-const ablock=(x,i)=>{const L=bqOrder(x.q);let k=0;const rows=[];
- L.forEach(q=>{if(isLine(q))return;if(isIns(q))return;k++;rows.push(arowN(q,k))});
- if(!rows.length)return '';
+const arowN=(q,n,tot)=>`<div class="arow"><div>${esc(qlab(q,n))}</div><div style="color:${ansColor()}">${ansOf(q)}</div><div>${q.pt?esc(q.pt):''}</div><div>${tot===undefined||tot===''||tot===null?'':'<b>'+tot+'</b>'}</div></div>`;
+const ablock=(x,i)=>{const L=bqOrder(x.q).filter(q=>!isLine(q)&&!isIns(q));if(!L.length)return '';const tt=rd2(qpts(L));let k=0;
+ const rows=L.map((q,j)=>arowN(q,++k,j==L.length-1&&tt>0?tt:''));
  return `<div class="exh"><span>${x.d==3?'نص الحديث':x.cap?esc(x.cap.split(' — ')[0]):'نص السورة'}</span><span>${cnt(rd2(ptsOf(x)))}</span></div>${ahead}${rows.join('')}`};
 const BQ=(i,x)=>VOC(i,x)+(x.q||[]).map((q,j)=>QED(i,j,q)).join('')+`<div class="add"><button data-a="addUp" data-e="${i}">+ سؤال نصي فوق ${x.d==3?'الحديث':'الآية'}</button><button data-a="popen" data-e="${i}">+ إضافة بعد هذا</button></div>`;
 const HB=(i,x)=>`<div class="sec" style="margin-bottom:12px"><div class="qh"><span>📜 حديث نبوي</span>${MV(i)}</div>${HD(i,null,x)}${BQ(i,x)}</div>`;
@@ -482,7 +488,7 @@ function voAdd(i,w){const x=S.ex[i];if(!x)return;x.vo=x.vo||[];const e=x.vo.find
 const VOC=(i,x)=>`<div class="vo-ed"><b style="font-size:13px;display:block;margin-top:10px">شرح المفردات</b>${(x.vo||[]).map((v,j)=>`<div class="g vrow"><label>الكلمة<input data-e="${i}" data-vo="${j}" data-k="w" value="${esc(v.w)}"></label><label>الشرح<input data-e="${i}" data-vo="${j}" data-k="m" value="${esc(v.m)}"></label><button class="x" data-a="delVo" data-e="${i}" data-vo="${j}" aria-label="حذف">✕</button></div>`).join('')}<div class="add"><button data-a="addVo" data-e="${i}">+ شرح مفردة</button><button data-a="voWords" data-e="${i}">كلمات من النص</button></div><div class="vpn vwd" hidden></div>${(x.vo||[]).length?`<label>الفاصل بين الشروح<select data-e="${i}" data-k="vsep"><option value="،"${(x.vsep||'،')=='،'?' selected':''}>فاصلة ،</option><option value="؛"${x.vsep=='؛'?' selected':''}>فاصلة منقوطة ؛</option><option value="–"${x.vsep=='–'?' selected':''}>شرطة –</option></select></label>`:''}</div>`;
 const QTX=(i,x)=>`<div class="sec" style="margin-bottom:12px"><div class="qh"><span><span class="badge">تعليمة</span></span>${MV(i)}</div><label>نص التعليمة<textarea data-e="${i}" data-k="x">${esc(x.x)}</textarea></label>${VTB('data-e="'+i+'"','x')}<div class="g" style="margin-top:8px"><label>الخط<select data-e="${i}" data-k="b"><option value="">عادي</option><option value="1"${x.b=='1'?' selected':''}>سميك</option></select></label><label>المحاذاة<select data-e="${i}" data-k="c"><option value="">عادية</option><option value="1"${x.c=='1'?' selected':''}>وسط الصفحة</option></select></label></div>${AFT(i)}</div>`;
 const QS=(i,x)=>{const n=flatNums()[i];const subs=(x.s||[]).map((s,j)=>{const at=`data-e="${i}" data-sb="${j}"`;return `<div class="q"><div class="qh"><span>${mkL(x,j)}-</span><button class="x" data-a="delSub" data-e="${i}" data-sb="${j}" aria-label="حذف">✕</button></div><label>نص الفرع<textarea ${at} data-k="x">${esc(s.x)}</textarea></label>${VTB(at,'x')}<div class="g"><label>النقطة<input type="number" step="0.25" min="0" ${at} data-k="pt" value="${esc(s.pt)}"></label><label>أسطر الإجابة<input type="number" min="0" max="30" ${at} data-k="ln" value="${esc(s.ln||0)}"></label></div><details${s.ans?' open':''}><summary style="cursor:pointer;color:var(--ac);font-size:13px">الإجابة النموذجية</summary><label>تظهر في ورقة الإجابة فقط<textarea ${at} data-k="ans">${esc(s.ans)}</textarea></label></details></div>`}).join('');
- return `<div class="sec" style="margin-bottom:12px"><div class="qh"><span>${n?n+'. ':''}<span class="badge">سؤال بأسئلة فرعية</span></span>${MV(i)}</div><label>التعليمة<textarea data-e="${i}" data-k="x">${esc(x.x)}</textarea></label>${VTB('data-e="'+i+'"','x')}<label>ترقيم الفروع<select data-e="${i}" data-k="mk"><option value="num"${x.mk=='let'?'':' selected'}>أرقام (1- 2- 3-)</option><option value="let"${x.mk=='let'?' selected':''}>حروف (أ- ب- جـ-)</option></select></label>${subs}<div class="add"><button data-a="addSub" data-e="${i}">+ فرع</button></div>${AFT(i)}</div>`};
+ return `<div class="sec" style="margin-bottom:12px"><div class="qh"><span>${n?n+'. ':''}<span class="badge">سؤال بأسئلة فرعية</span></span>${MV(i)}</div><label>التعليمة<textarea data-e="${i}" data-k="x">${esc(x.x)}</textarea></label>${VTB('data-e="'+i+'"','x')}<label>ترقيم الفروع<select data-e="${i}" data-k="mk"><option value="num"${x.mk=='let'?'':' selected'}>أرقام (1- 2- 3-)</option><option value="let"${x.mk=='let'?' selected':''}>حروف (أ- ب- جـ-)</option></select></label><label class="chk"><input type="checkbox" data-e="${i}" data-k="req"${x.req=='1'?' checked':''}> إضافة عنوان «المطلوب :» قبل الفروع</label>${subs}<div class="add"><button data-a="addSub" data-e="${i}">+ فرع</button></div>${AFT(i)}</div>`};
 const VTB=(at,k)=>`<div class="vwrap"><div class="vtb"><button type="button" data-a="vbr" ${at} data-vk="${k}" title="قوسان للآية">{ }</button><button type="button" data-a="vmk" ${at} data-vk="${k}">علامات</button><button type="button" data-a="vq" ${at} data-vk="${k}">من المصحف</button></div><div class="vpn" hidden></div></div>`;
 const VMARKS=[['\u06D6','صلى'],['\u06D7','قلى'],['\u06D8','م'],['\u06D9','لا'],['\u06DA','ج'],['\u06DB','تعانق'],['\u06DC','س'],['\u0653','مد'],['\u0670','ألف خنجرية'],['\u06E1','سكون قرآني'],['\u06E2','ميم صغيرة'],['\u06E5','واو صغيرة'],['\u06E6','ياء صغيرة'],['\u06E7','ياء عليا'],['\u06E8','نون صغيرة'],['\u06EA','دائرة سفلى'],['\u06EB','دائرة عليا'],['\u06EC','دائرة مملوءة'],['\u06ED','ميم سفلى'],['\u06DD','نهاية آية'],['\u06DE','ربع الحزب'],['\u06E9','سجدة'],['\u064E','فتحة'],['\u064F','ضمة'],['\u0650','كسرة'],['\u0651','شدة'],['\u0652','سكون'],['\u064B','تنوين فتح'],['\u064C','تنوين ضم'],['\u064D','تنوين كسر']];
 const vsel=d=>'[data-e="'+d.e+'"]'+(d.sb!==undefined?'[data-sb="'+d.sb+'"]':d.q!==undefined?'[data-q="'+d.q+'"]':':not([data-q]):not([data-sb])')+'[data-k="'+d.vk+'"]';
@@ -556,7 +562,7 @@ const mOf=q=>{if(!q.m){q.m=lines(q.e).map(l=>{const a=l.split('|').map(s=>s.trim
 const mkr=n=>S.s.qnum=='none'?'':'<span class="num">'+(S.s.qnum=='num'?n+'-':'-')+'</span> ';
 const LET=['أ','ب','جـ','د','هـ','و','ز','ح','ط','ي','ك','ل','م','ن','س','ع','ف','ص','ق','ر'];
 const mkL=(x,k)=>x.mk=='let'?(LET[k]||String(k+1)):String(k+1);
-const qsHtml=(q,n)=>{let out='<div class="qq ins">'+mkr(n)+nlq(q.x)+'</div>';
+const qsHtml=(q,n)=>{let out='<div class="qq ins">'+mkr(n)+nlq(q.x)+'</div>'+(q.req=='1'?'<div class="qq ins req">المطلوب :</div>':'');
  (q.s||[]).forEach((s,k)=>{const pt=parseFloat(s.pt)||0,c=Math.min(30,Math.max(0,parseInt(s.ln)||0));
   out+='<div class="qq sub'+(pt>0?' hp':'')+'">'+(pt>0?'<span class="pt">('+pt+' ن)</span>':'')+'<span class="num">'+mkL(q,k)+'-</span> '+nlq(s.x)+'</div>'+(c?'<div class="qq lns">'+'<div class="ln"></div>'.repeat(c)+'</div>':'')});
  return out};
@@ -583,11 +589,24 @@ function qhtml0(q,n){
 }
 const qlab=(q,n)=>{let s=unb(q.x||q.cap||T[q.y]||'').replace(/\s+/g,' ').trim();if(s.length>46)s=s.slice(0,46)+'…';return n+') '+s};
 const ansOf=q=>q.ans?nlq(q.ans):(q.y=='match'?mOf(q).map(r=>esc(r[0])+' ↔ '+esc(r[1])).join('<br>'):'&nbsp;');
-function ansHTML(){const h=S.h,dl=dateLine(),NUMS=flatNums();let need=true;
+function ansHTML(){const h=S.h,dl=dateLine(),NUMS=flatNums();
+ const grp=[],sum=[],hpv=[],last=[];let g=-1;
+ S.ex.forEach((x,i)=>{if(x.d==4)return;
+  if(x.d==1){g++;sum[g]=0;hpv[g]=0;return}
+  if(x.d==2||x.d==3){g++;sum[g]=0;hpv[g]=0;g++;sum[g]=0;hpv[g]=0;return}
+  if(!x.d){g++;sum[g]=0;hpv[g]=hp(x);return}
+  if(isLine(x))return;
+  if(g<0){g=0;sum[0]=0;hpv[0]=0}
+  grp[i]=g;sum[g]+=own(x);last[g]=i});
+ const totalOf=g=>sum[g]>0?rd2(sum[g]):(hpv[g]>0?hpv[g]:'');
+ let need=true;
  const rows=S.ex.map((x,i)=>{if(x.d==4)return '';if(x.d==1){need=true;return partHTML(x,i)}
   if(x.d==2||x.d==3){const r=ablock(x,i);need=true;return r}
   if(!x.d){need=true;return `<div class="exh"><span>${hLabel(x)}${x.t?': '+esc(x.t):''}</span><span>${cnt(hp(x))}</span></div>`}
-  if(x.y=='qs'){const pre=need?ahead:'';need=false;return pre+(x.s||[]).map((s,k)=>arowN(s,NUMS[i]+'-'+mkL(x,k))).join('')}if(isLine(x))return '';const pre=need?ahead:'';need=false;return pre+arowN(x,NUMS[i])}).join('');
+  if(isLine(x))return '';
+  const gi=grp[i],pre=need?ahead:'',tot=last[gi]===i?totalOf(gi):'';need=false;
+  if(x.y=='qs'){const n=(x.s||[]).length;return pre+(x.s||[]).map((s,k)=>arowN(s,NUMS[i]+'-'+mkL(x,k),k==n-1?tot:'')).join('')}
+  return pre+arowN(x,NUMS[i],tot)}).join('');
  const tot=totalPts(S.ex);
  return `<div class="ttl">نموذج الإجابة وسلم التنقيط<br><span style="font-weight:400;font-size:.9em">${esc(h.kind)} في مادة ${esc(h.subject)} — ${esc(h.level)}${h.branch?' — '+esc(h.branch):''} — ${esc(h.year)}</span></div>${dl?`<div class="dt">${esc(dl)}</div>`:''}${rows}<div class="end">المجموع: ${tot} / 20</div>`}
 function pageMargins(){const m=/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent)?'pa':'pc';return ['t','r','b','l'].map(k=>{const v=parseFloat(S.s[m+'_'+k]);return isNaN(v)?5:Math.min(30,Math.max(0,v))})}
@@ -662,7 +681,7 @@ document.addEventListener('input',e=>{
  if('sb' in d){const it=(S.ex[d.e].s||[])[d.sb];if(it){it[d.k]=t.value;upd()}return}
  if('vo' in d){const it=(S.ex[d.e].vo||[])[d.vo];if(it){it[d.k]=t.value;upd()}return}
  if(d.h)S.h[d.h]=t.value;else if(d.s)S.s[d.s]=t.value;
- else if(d.k){const x=S.ex[d.e];if(d.q!==undefined){const q=x.q[d.q];q[d.k]=t.value;if(['su','fa','ta'].includes(d.k)){fillQ(q);for(const k of ['e','cap']){const el=document.querySelector(`[data-e="${d.e}"][data-q="${d.q}"][data-k="${k}"]`);if(el)el.value=q[k]}}}else{x[d.k]=t.value;if(d.k=='w'){ed();upd();return}if(x.d==2&&['su','fa','ta'].includes(d.k)){fillQ(x);for(const k of ['e','cap']){const el=document.querySelector(`[data-e="${d.e}"][data-k="${k}"]:not([data-q])`);if(el)el.value=x[k]}}}}
+ else if(d.k){const x=S.ex[d.e];if(d.q!==undefined){const q=x.q[d.q];q[d.k]=t.value;if(['su','fa','ta'].includes(d.k)){fillQ(q);for(const k of ['e','cap']){const el=document.querySelector(`[data-e="${d.e}"][data-q="${d.q}"][data-k="${k}"]`);if(el)el.value=q[k]}}}else{x[d.k]=t.type=='checkbox'?(t.checked?'1':''):t.value;if(d.k=='w'){ed();upd();return}if(x.d==2&&['su','fa','ta'].includes(d.k)){fillQ(x);for(const k of ['e','cap']){const el=document.querySelector(`[data-e="${d.e}"][data-k="${k}"]:not([data-q])`);if(el)el.value=x[k]}}}}
  else return;upd();
 });
 document.addEventListener('click',e=>{

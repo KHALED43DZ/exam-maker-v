@@ -216,6 +216,10 @@ body[data-v="pv"] .b-pv.g3{grid-template-columns:auto repeat(3,1fr)}
 .arow>div:nth-child(n+3){text-align:center;padding:2px 2px}
 .arow.ah>.ahm{padding:0}.ahm>div:first-child{padding:2px 4px;border-bottom:1.3px solid #000}
 .ahs{display:grid;grid-template-columns:1fr 1fr}.ahs span{padding:1px 2px;font-size:.85em;font-weight:400}.ahs span+span{border-inline-start:1.3px solid #000}
+body[data-v="imp"] .b-set{display:flex}body[data-v="imp"] .b-set .tot{display:none}
+body[data-v="imp"] #v-imp{display:flex;flex-direction:column;gap:12px}
+.b-home .bigb{width:auto;flex:1;font-size:15px}
+.imr{display:flex;gap:8px;align-items:flex-start;padding:7px 0;border-bottom:1px dashed var(--bd);font-size:14px;flex-wrap:wrap;line-height:1.7}.imr>span:nth-child(2){flex:1 1 60%}.imr .imu{flex-basis:100%}
 @media print{.bk,.pop{display:none!important}}
 @media print{
  .sheet{zoom:1!important;width:auto;height:auto;padding:0;margin:0;box-shadow:none;background:none;break-after:page;page-break-after:always}
@@ -226,9 +230,9 @@ body[data-v="pv"] .b-pv.g3{grid-template-columns:auto repeat(3,1fr)}
 </head>
 <body data-v="home">
 <div class="bar">
- <div class="bg b-home"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.19.0</span></div><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button></div>
- <div class="bg b-home"><button class="p bigb" data-a="newx"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> امتحان / فرض جديد</button></div>
- <div class="bg b-top"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.19.0</span></div><button class="ib" data-a="home" aria-label="الصفحة الرئيسية" title="الصفحة الرئيسية"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></button><button class="p pgb" data-a="newx">+ امتحان/فرض</button><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button><span class="tot"></span></div>
+ <div class="bg b-home"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.20.0</span></div><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button></div>
+ <div class="bg b-home"><button class="bigb" data-a="impgo"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg> نسخ ورقة</button><button class="p bigb" data-a="newx"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> امتحان / فرض جديد</button></div>
+ <div class="bg b-top"><div class="brand"><h1>مولّد أوراق الامتحان</h1><span class="ver">الإصدار 1.20.0</span></div><button class="ib" data-a="home" aria-label="الصفحة الرئيسية" title="الصفحة الرئيسية"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></button><button class="p pgb" data-a="newx">+ امتحان/فرض</button><button class="ib instb" data-a="install" aria-label="تثبيت التطبيق" title="تثبيت التطبيق" style="display:none"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M4 21h16"/></svg></button><span class="tot"></span></div>
  <div class="bg b-nav nav">
   <button class="p tb" data-a="popen"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>إضافة</span></button>
   <button class="tb" id="nbq" data-a="view" data-v="ed"><svg class="ic" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>الأسئلة</span></button>
@@ -305,6 +309,18 @@ body[data-v="pv"] .b-pv.g3{grid-template-columns:auto repeat(3,1fr)}
    <div class="add"><button data-a="lexp">تصدير كل الاختبارات (ملف)</button></div>
    <label style="margin-top:8px">استيراد ملف<input type="file" id="lfile" accept="application/json,.json"></label>
    <span style="font-size:12px;color:var(--mut);line-height:1.8;display:block;margin-top:6px">الاختبارات تُحفظ تلقائياً في ذاكرة هذا المتصفح. استعمل التصدير للاحتياط أو لنقلها إلى جهاز آخر.</span>
+  </div>
+ </div>
+ <div id="v-imp" class="view">
+  <div class="sec"><h2>١. أضف الورقة</h2>
+   <label>صورة أو ملف (يمكن اختيار أكثر من واحد): صور، PDF، Word، نص<input type="file" id="imf" multiple accept="image/*,.pdf,.docx,.txt,application/pdf"></label>
+   <div id="imst" style="font-size:13px;color:var(--ac);margin-top:6px;line-height:1.8"></div>
+   <label style="margin-top:8px">أو الصق النص هنا (ويمكنك تصحيح النص المقروء قبل التحليل)<textarea id="imt" style="min-height:160px"></textarea></label>
+   <span style="font-size:12px;color:var(--mut);line-height:1.8;display:block;margin-top:6px">تُقرأ الصور وملفات PDF الممسوحة داخل متصفحك، فلا تُرسَل الورقة إلى أي خادم. لكن أداة القراءة نفسها تُحمَّل من الإنترنت أول مرة (حجمها عدة ميغابايتات). النتيجة مسودة تحتاج مراجعة، فالقراءة الآلية قد تخطئ مع التشكيل والخط اليدوي.</span>
+   <div class="add"><button class="p" data-a="impan">تحليل النص</button></div>
+  </div>
+  <div class="sec" id="imr" hidden><h2>٢. مراجعة المسودة</h2><div id="imv"></div>
+   <div class="add" style="margin-top:12px"><button class="p" data-a="impmk">إنشاء الاختبار</button></div>
   </div>
  </div>
  <div id="v-new" class="view">
@@ -391,6 +407,154 @@ function migrateLegacy(){if(localStorage.getItem(LK)!==null)return;const idx=[];
  (rj('exam1_saves')||[]).forEach(e=>{if(e&&e.data)put(e.data,e.name,e.ts)});
  wj(LK,idx);if(act)localStorage.setItem(AK,act);
  if(cur&&cur.s){const dv={};Object.keys(cur.s).forEach(k=>{if(DEVK(k))dv[k]=cur.s[k]});wj(DK,dv)}}
+
+/* ===== نسخ ورقة امتحان: قراءة وتحليل ومطابقة ===== */
+const dig=s=>String(s==null?'':s).replace(/[٠-٩]/g,c=>'٠١٢٣٤٥٦٧٨٩'.indexOf(c));
+const skel=s=>String(s==null?'':s).replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640\u08D3-\u08FF\uFD3E\uFD3F]/g,'').replace(/[أإآٱ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[اءؤئ]/g,'').replace(/[^\u0621-\u064A\s]/g,' ').replace(/\s+/g,' ').trim();
+const shing=a=>{const o=new Set();for(let i=0;i+2<a.length;i++)o.add(a[i]+' '+a[i+1]+' '+a[i+2]);return o};
+let QI=null,HI=null;
+function qidx(){if(QI)return QI;QI=new Map();Object.keys(W.a).forEach(su=>W.a[su].forEach((t,k)=>{const id=(+su)*1000+k+1;shing(skel(t).split(' ').filter(Boolean)).forEach(s=>{const l=QI.get(s);if(l)l.push(id);else QI.set(s,[id])})}));return QI}
+function matchQuran(text,hint){const q=skel(text).split(' ').filter(Boolean);if(q.length<4)return null;const sh=shing(q);if(!sh.size)return null;const I=qidx(),hit=new Map();
+ sh.forEach(s=>{(I.get(s)||[]).forEach(id=>{let z=hit.get(id);if(!z){z=new Set();hit.set(id,z)}z.add(s)})});if(!hit.size)return null;
+ let hs=0;if(hint){const hk=skel(hint);hs=W.n.findIndex(n=>skel(n)==hk)+1}
+ let cand=[...hit.entries()].map(e=>[e[0],e[1].size]);if(hs){const f=cand.filter(c=>Math.floor(c[0]/1000)==hs);if(f.length)cand=f}
+ cand.sort((a,b)=>b[1]-a[1]);const id=cand[0][0],su=Math.floor(id/1000);let fa=id%1000,ta=fa;const cov=new Set(hit.get(id));
+ const vw=a=>skel((W.a[su]||[])[a-1]||'').split(' ').filter(Boolean),sel=new Set(vw(fa));
+ const gain=a=>{const z=hit.get(su*1000+a);if(!z)return 0;let n=0;z.forEach(s=>{if(!cov.has(s))n++});return n};
+ const wgain=a=>{const r=q.filter(w=>w.length>=3&&!sel.has(w));if(!r.length||a<1||a>(W.a[su]||[]).length)return false;const v=new Set(vw(a)),f=r.filter(w=>v.has(w)).length;return f>=1&&f/r.length>=0.7};
+ const take=a=>{const z=hit.get(su*1000+a);if(z)z.forEach(s=>cov.add(s));vw(a).forEach(w=>sel.add(w))};
+ for(;;){const a=ta+1;if(gain(a)>=2||wgain(a)){take(a);ta=a}else break}
+ for(;;){const a=fa-1;if(a<1)break;if(gain(a)>=2||wgain(a)){take(a);fa=a}else break}
+ const wc=q.filter(w=>sel.has(w)).length/q.length,sc=cov.size/sh.size;
+ return {su:String(su),fa:String(fa),ta:String(ta),score:Math.min(1,sh.size<=6?Math.max(sc,wc):sc)}}
+function hidx(){if(HI)return HI;HI=new Map();hlib().forEach(a=>{shing(skel(a.t).split(' ').filter(Boolean)).forEach(s=>{const l=HI.get(s);if(l)l.push(a.id);else HI.set(s,[a.id])})});return HI}
+function matchHadith(text){const q=skel(text).split(' ').filter(Boolean);if(q.length<5)return null;const sh=shing(q);if(!sh.size)return null;const I=hidx(),votes=new Map();
+ sh.forEach(s=>{(I.get(s)||[]).forEach(id=>votes.set(id,(votes.get(id)||0)+1))});if(!votes.size)return null;
+ let best=null;votes.forEach((v,id)=>{if(!best||v>best[1])best=[id,v]});const a=hlib().find(z=>z.id==best[0]);
+ return {id:a.id,t:a.t,c:a.c,g:a.g,score:Math.min(1,best[1]/sh.size)}}
+const ORDI={'الاول':1,'الاولي':1,'الاولى':1,'الثاني':2,'الثانية':2,'الثالث':3,'الثالثة':3,'الرابع':4,'الرابعة':4,'الخامس':5,'الخامسة':5,'السادس':6,'السادسة':6,'السابع':7,'السابعة':7,'الثامن':8,'الثامنة':8,'التاسع':9,'التاسعة':9,'العاشر':10,'العاشرة':10};
+const ordOf=w=>ORDI[String(w).replace(/[أإآ]/g,'ا').replace(/ه$/,'ة').replace(/ى/g,'ي')]||ORDI[String(w).replace(/[أإآ]/g,'ا')]||0;
+const clean=s=>dig(s).replace(/\u0640/g,'').replace(/[\u200E\u200F\u202A-\u202E\u2066-\u2069]/g,'').replace(/[✓✔✗✘√×]/g,' ').replace(/^[\s•·●○▪■\*]+/,'').replace(/[ \t\u00A0]+/g,' ').trim();
+const isNoise=t=>/^\d+\s*\/\s*\d+$/.test(t)||/\.(com|net|org)(\s|$)/i.test(t)||/(CamScanner|Scanned with)/i.test(t)||/^نسأل الله/.test(t)||/^بالتوفيق/.test(t)||/^[\-–—_=\.\s]{3,}$/.test(t)||/^الجمهورية الجزائرية/.test(t)||/^وزارة التربية/.test(t);
+const rePart=/^(?:الجزء|الموضوع)\s+([\u0621-\u064A]+)\s*[:：\-–]?\s*(.*)$/;
+const reHead=/^(التمرين|السؤال|الوضعية|المسألة|النشاط)\s+([\u0621-\u064A]+)\s*[:：\-–]?\s*(.*)$/;
+const reQ=/^\(?\s*(\d{1,2})\s*[\)\-\.\u06D4\u2013:]\s*(.*)$/;
+const reQuran=/^قال(?:\s+الله)?\s+تعالى\s*[:：]?\s*(.*)$/;
+const ptRe=/[\(\[]\s*(\d+(?:[.,]\d+)?)\s*(?:ن|نقطة|نقاط)\s*[\)\]]|[\(\[]\s*(?:ن|نقطة|نقاط)\s*(\d+(?:[.,]\d+)?)\s*[\)\]]/;
+const takePts=s=>{const m=ptRe.exec(s||'');if(!m)return {s:String(s||'').trim(),pt:''};return {s:(s.slice(0,m.index)+' '+s.slice(m.index+m[0].length)).replace(/\s+/g,' ').trim(),pt:String(parseFloat(String(m[1]||m[2]).replace(',','.')))}};
+const LO='أبتثجحخدذرزسشصضطظعغفقكلمنهوي';
+const letIx=l=>LO.indexOf(l=='ا'||l=='إ'?'أ':l);
+function mapKind(s){if(/تشخيص/.test(s))return 'تقويم تشخيصي';const o=(/(?:الثلاثي|الفصل|الفرض)\s+(\S+)/.exec(s)||[])[1],n=ordOf(o||'');
+ if(/فرض/.test(s)){if(n>=1&&n<=3)return 'الفرض '+ORDM[n-1];if(/محروس/.test(s))return 'فرض محروس';return 'فرض المراقبة'}
+ if(/(اختبار|امتحان)/.test(s)){return 'اختبار الفصل '+ORDM[(n>=1&&n<=3?n:1)-1]}return ''}
+function parseLevel(s,h){const m=/السنة\s+(\S+)\s+(ابتدائي|ابتدائية|متوسط|متوسطة|ثانوي|ثانوية)/.exec(s);
+ if(m){const k=ordOf(m[1]),st=/ابتد/.test(m[2])?'ابتدائي':/متوسط/.test(m[2])?'متوسط':'ثانوي';if(k>=1&&k<=5)h.level='السنة '+ORDF2[k-1]+' '+st}
+ const b=/['"«»“”‘’`´]\s*([^'"«»“”‘’`´]+?)\s*['"«»“”‘’`´]/.exec(s);if(b)h.branch=b[1].trim()}
+function headerLine(t,h){let m;
+ if(/مديرية\s+التربية/.test(t)){h.dir=t.replace(/.*مديرية\s+التربية\s*(?:لولاية|ل)?\s*[:：]?\s*/,'').trim();return true}
+ if(/^(?:ثانوية|متوسطة|ابتدائية|مدرسة|متقن|إكمالية)/.test(t)&&t.split(' ').length<=8){h.school=t;return true}
+ if((m=/^(.*?)\s*(?:في\s+)?مادة\s*[:：]?\s*(.+)$/.exec(t))&&(/(اختبار|امتحان|فرض|تقويم)/.test(m[1])||!m[1].trim())){if(m[1].trim()){const k=mapKind(m[1]);if(k)h.kind=k}h.subject=m[2].replace(/[:：]+$/,'').trim();return true}
+ if(/^المستوى/.test(t)){parseLevel(t,h);return true}
+ if(/^المدة/.test(t)){h.dur=t.replace(/^المدة\s*[:：]?\s*/,'').trim();return true}
+ if((m=/(20\d\d)\s*[\/\-]\s*(20\d\d)/.exec(t))&&t.length<40){h.year=m[1]+'/'+m[2];return true}
+ if(!h.kind&&/^(اختبار|امتحان|فرض)/.test(t)&&t.length<45&&!reQ.test(t)){const k=mapKind(t);if(k){h.kind=k;return true}}
+ return false}
+function closeBlock(b){const text=b.lines.join(' ').replace(/\s+/g,' ').trim();
+ if(b.kind=='q'){let tx=text.replace(/[﴿﴾«»]/g,' ').replace(/\(\s*\d{1,3}\s*\)/g,' ').replace(/\s+/g,' ').trim(),hint='';const ws=tx.split(' ');
+  for(let k=1;k<=3&&ws.length>k+3;k++){const cand=ws.slice(-k).join(' ');if(W.n.some(n=>skel(n)==skel(cand)&&skel(cand))){hint=cand;tx=ws.slice(0,-k).join(' ');break}}
+  return {item:{d:2,su:'1',fa:'1',ta:'1',pre:b.pre,q:[],e:'\uFD3F '+tx+' \uFD3E',cap:hint?'سورة '+hint:''},meta:{kind:'q',raw:tx,hint}}}
+ let src='',body=b.lines.map(l=>{const m=/^[\(\[]?\s*(رواه[^\)\]]*?)\s*[\)\]]?\s*$/.exec(l);if(m){src=m[1].trim();return ''}const m2=/\s*[\(\[]\s*(رواه[^\)\]]*)[\)\]]\s*$/.exec(l);if(m2){src=m2[1].trim();return l.slice(0,m2.index)}return l}).join(' ').replace(/\s+/g,' ').trim();
+ return {item:{d:3,e:body,r:'',c:src,q:[]},meta:{kind:'h',raw:body}}}
+function splitSubs(t,c){const re=/(?:^|\s)([أاإبتثجحخدذرزسشصضطظعغفقكلمنهوي])\s*[\-–]\s+/g,mk=[];let m;
+ while((m=re.exec(t))){const sp=/^\s/.test(m[0])?1:0;mk.push({i:m.index+sp,l:m[1],len:m[0].length-sp})}
+ if(!mk.length)return null;let prev=c.subs.length?letIx(c.subs[c.subs.length-1].l):-1;
+ for(const k of mk){const x=letIx(k.l);if(x<=prev)return null;prev=x}
+ if(!c.subs.length&&letIx(mk[0].l)!==0)return null;
+ const out=[],pre=t.slice(0,mk[0].i).trim();mk.forEach((k,n)=>{const end=n+1<mk.length?mk[n+1].i:t.length;out.push({l:k.l,text:t.slice(k.i+k.len,end).trim()})});return {pre,subs:out}}
+function buildQ(c){const tp=takePts(c.text),main=tp.s.trim(),pt=tp.pt||c.pt||'';
+ const subs=c.subs.map(s=>{const p=takePts(s.text);return {x:p.s.trim(),pt:p.pt,l:s.l}});const out=[];
+ if(subs.length>=2&&/(اختر|الإجابة الصحيحة|الاجابة الصحيحة|ضع علامة)/.test(main))out.push({d:6,y:'mcq',x:main,e:subs.map(s=>s.x).join('\n'),pt,ln:'0'});
+ else if(subs.length)out.push({d:6,y:'qs',x:main,mk:'let',req:'',s:subs.map(s=>({x:s.x,pt:s.pt,ln:'2',ans:''}))});
+ else if(/(\.{3,}|…|_{3,})/.test(main))out.push({d:6,y:'fill',x:main.replace(/(\.{3,}|…+|_{3,})/g,'___'),pt,ln:'0'});
+ else if(/صح\s*(?:أو|او|أم|ام)\s*خط/.test(main))out.push({d:6,y:'tf',x:main,pt,ln:'0'});
+ else out.push({d:6,y:'sq',x:main,pt,ln:'3'});
+ if(c.tbl)out.push({d:6,y:'tb',x:'',g:[c.tbl,c.tbl.map(()=>''),c.tbl.map(()=>'')],pt:'',ln:'0'});return out}
+function parseExamText(raw){
+ const L=String(raw||'').split(/\r?\n/).map(r=>({r:dig(r),t:clean(r)})).filter(x=>x.t);
+ const h={},ex=[],meta=[];let ctx=null,blk=null;
+ const push=(it,mt)=>{ex.push(it);if(mt)meta[ex.length-1]=mt};
+ const flush=()=>{if(blk){const r=closeBlock(blk);push(r.item,r.meta);blk=null}if(ctx){buildQ(ctx).forEach(it=>push(it));ctx=null}};
+ for(const {r,t} of L){
+  if(isNoise(t)||headerLine(t,h))continue;let m;
+  if((m=rePart.exec(t))&&ordOf(m[1])){flush();const pm=/(\d+(?:[.,]\d+)?)/.exec(m[2]||'');push({d:1,w:'الجزء',n:String(ordOf(m[1])),t:'',p:pm?String(parseFloat(pm[1].replace(',','.'))):''});continue}
+  if((m=reHead.exec(t))&&ordOf(m[2])){flush();const tp=takePts(m[3]||'');push({w:m[1],n:String(ordOf(m[2])),t:tp.s.replace(/^[:：\-–\s]+/,'').trim(),p:tp.pt});continue}
+  if(/^المطلوب\s*[:：]?\s*$/.test(t)){flush();push({d:6,y:'tx',x:'المطلوب :',b:'1',c:''});continue}
+  if((m=reQuran.exec(t))){flush();blk={kind:'q',pre:/الله/.test(t)?'قال الله تعالى:':'قال تعالى:',lines:m[1]?[m[1]]:[]};continue}
+  if(!ctx&&!blk&&/^عن\s/.test(t)&&/قال/.test(t)&&(/(رضي|رضى)\s+الله/.test(t)||/النبي|رسول\s+الله/.test(t))){flush();blk={kind:'h',lines:[t]};continue}
+  if((m=reQ.exec(t))){flush();const tp=takePts(m[2]);ctx={n:+m[1],text:tp.s,pt:tp.pt,subs:[],tbl:null};continue}
+  if(blk){blk.lines.push(t);continue}
+  if(ctx){const cells=r.split(/\s{3,}|\t|\s*\|\s*/).map(s=>s.trim()).filter(Boolean);
+   if(cells.length>=3&&cells.every(c=>c.split(' ').length<=3&&!/[.،؟:؛]/.test(c))){ctx.tbl=cells;continue}
+   const sp=splitSubs(t,ctx);
+   if(sp){if(sp.pre){if(ctx.subs.length)ctx.subs[ctx.subs.length-1].text+=' '+sp.pre;else ctx.text+=' '+sp.pre}sp.subs.forEach(s=>ctx.subs.push(s));continue}
+   if(ctx.subs.length)ctx.subs[ctx.subs.length-1].text+=' '+t;else ctx.text+=' '+t}}
+ flush();return {h,ex,meta}}
+function makeDraft(text){const d=parseExamText(text);d.use={};
+ d.ex.forEach((it,i)=>{const m=d.meta[i];if(!m)return;
+  if(it.d==2){const mt=matchQuran(m.raw,m.hint);if(mt&&mt.score>=0.35){m.match=mt;d.use[i]=true}}
+  else if(it.d==3){const mt=matchHadith(m.raw);if(mt&&mt.score>=0.4){m.match=mt;d.use[i]=false}}});return d}
+function finalizeDraft(d){return d.ex.map((it,i)=>{const o=JSON.parse(JSON.stringify(it)),m=d.meta[i];
+ if(m&&m.match&&d.use[i]){if(o.d==2){o.su=m.match.su;o.fa=m.match.fa;o.ta=m.match.ta;o.pre=o.pre||'قال تعالى:';fillQ(o)}else if(o.d==3){o.e=m.match.t;if(m.match.c)o.c=m.match.c}}return o})}
+function impSummary(it,m){const e=s=>String(s||'').replace(/\s+/g,' ').trim();
+ if(it.d==1)return {t:'جزء',x:'الجزء '+ordTxt('الجزء',it.n)+(it.p?' ('+it.p+' ن)':'')};
+ if(it.d==2)return {t:'آية',x:(m&&m.match&&0?'':e(it.e).slice(0,60)+'…')};
+ if(it.d==3)return {t:'حديث',x:e(it.e).slice(0,60)+'…'+(it.c?' ('+it.c+')':'')};
+ if(it.y=='tx')return {t:'تعليمة',x:e(it.x)};
+ if(!it.d)return {t:'عنوان',x:hLabel(it)+(it.t?': '+it.t:'')+(it.p?' ('+it.p+' ن)':'')};
+ if(it.y=='qs')return {t:'أسئلة فرعية',x:e(it.x).slice(0,50)+' — '+(it.s||[]).length+' فروع'};
+ return {t:T[it.y]||'سؤال',x:e(it.x||it.g&&it.g[0].join(' | ')).slice(0,60)+(it.pt?' ('+it.pt+' ن)':'')}}
+/* ----- القراءة من الملفات (تحمَّل المكتبات عند الحاجة فقط) ----- */
+const LS={};const loadScript=u=>LS[u]||(LS[u]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=u;s.onload=ok;s.onerror=()=>no(new Error('تعذّر تحميل أداة القراءة. تأكد من الاتصال بالإنترنت.'));document.head.appendChild(s)}));
+const TESS='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js',PDFJS='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js',PDFW='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js',MAMM='https://cdn.jsdelivr.net/npm/mammoth@1.8.0/mammoth.browser.min.js';
+let TW=null;
+async function ocrCanvas(cv,prog){await loadScript(TESS);if(!TW)TW=await Tesseract.createWorker('ara',1,{logger:m=>{if(prog&&m.status)prog('قراءة الصورة: '+m.status+(m.progress!=null?' '+Math.round(m.progress*100)+'%':''))}});const r=await TW.recognize(cv);return r.data.text}
+function fileCanvas(file){return new Promise((ok,no)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const k=Math.min(1,2000/Math.max(im.width,im.height)),cv=document.createElement('canvas');cv.width=Math.round(im.width*k);cv.height=Math.round(im.height*k);const c=cv.getContext('2d');c.drawImage(im,0,0,cv.width,cv.height);
+ const d=c.getImageData(0,0,cv.width,cv.height),p=d.data;let lo=255,hi=0;for(let i=0;i<p.length;i+=4){const g=(p[i]*.3+p[i+1]*.59+p[i+2]*.11)|0;p[i]=p[i+1]=p[i+2]=g;if(g<lo)lo=g;if(g>hi)hi=g}
+ const sc=hi>lo?255/(hi-lo):1;for(let i=0;i<p.length;i+=4){const v=Math.max(0,Math.min(255,(p[i]-lo)*sc));p[i]=p[i+1]=p[i+2]=v}c.putImageData(d,0,0);URL.revokeObjectURL(u);ok(cv)};im.onerror=()=>{URL.revokeObjectURL(u);no(new Error('تعذّر فتح الصورة'))};im.src=u})}
+async function pdfText(file,prog){await loadScript(PDFJS);const lib=window.pdfjsLib;lib.GlobalWorkerOptions.workerSrc=PDFW;const doc=await lib.getDocument({data:await file.arrayBuffer()}).promise;let out='';
+ for(let p=1;p<=doc.numPages;p++){prog('ملف PDF: صفحة '+p+' من '+doc.numPages);const pg=await doc.getPage(p),tc=await pg.getTextContent(),rows=new Map();
+  tc.items.forEach(it=>{const y=Math.round(it.transform[5]/3);if(!rows.has(y))rows.set(y,[]);rows.get(y).push(it.str)});
+  const txt=[...rows.keys()].sort((a,b)=>b-a).map(y=>rows.get(y).join(' ')).join('\n');
+  if(txt.replace(/\s/g,'').length>=30)out+=txt+'\n\n';
+  else{const vp=pg.getViewport({scale:2}),cv=document.createElement('canvas');cv.width=vp.width;cv.height=vp.height;await pg.render({canvasContext:cv.getContext('2d'),viewport:vp}).promise;out+=await ocrCanvas(cv,prog)+'\n\n'}}return out}
+async function docxText(file){await loadScript(MAMM);return (await mammoth.extractRawText({arrayBuffer:await file.arrayBuffer()})).value}
+async function readFiles(files){const st=$('#imst'),ta=$('#imt');const prog=m=>{if(st)st.textContent=m};let acc=ta.value?ta.value+'\n\n':'';
+ try{for(const f of files){prog('جارٍ قراءة: '+f.name);const n=f.name.toLowerCase();let t='';
+   if(f.type.startsWith('image/'))t=await ocrCanvas(await fileCanvas(f),prog);
+   else if(n.endsWith('.pdf')||f.type=='application/pdf')t=await pdfText(f,prog);
+   else if(n.endsWith('.docx'))t=await docxText(f);
+   else t=await f.text();
+   acc+=t+'\n\n';ta.value=acc}
+  prog('تمت القراءة. راجع النص وصحّح الأخطاء ثم اضغط «تحليل النص».')}
+ catch(e){prog('تعذّرت القراءة: '+e.message)}
+ if(TW){try{await TW.terminate()}catch(e){}TW=null}}
+/* ----- الواجهة ----- */
+let IMP=null;
+function prepImp(){const r=$('#imr');if(r)r.hidden=true;IMP=null}
+function renderImp(){const d=IMP,box=$('#imv'),hd=d.h,names={kind:'النوع',subject:'المادة',level:'المستوى',branch:'الشعبة',dur:'المدة',dir:'المديرية',school:'المؤسسة',year:'السنة'};
+ const hs=Object.keys(names).filter(k=>hd[k]).map(k=>`<span class="bd2" style="--kc:var(--kb)">${names[k]}: ${esc(hd[k])}</span>`).join(' ')||'<small>لم أجد بيانات الترويسة.</small>';
+ const rows=d.ex.map((it,i)=>{const s=impSummary(it,d.meta[i]),m=d.meta[i]&&d.meta[i].match;let ck='';
+  if(m&&it.d==2)ck=`<label class="chk imu"><input type="checkbox" data-i="${i}"${d.use[i]?' checked':''}> استعمال نص المصحف (ورش): سورة ${esc(W.n[m.su-1]||'')} ${m.fa}${m.ta>m.fa?'-'+m.ta:''} · تطابق ${Math.round(m.score*100)}%</label>`;
+  if(m&&it.d==3)ck=`<label class="chk imu"><input type="checkbox" data-i="${i}"${d.use[i]?' checked':''}> استعمال نص المكتبة: حديث رقم ${m.id}${m.c?' ('+esc(m.c)+')':''} · تطابق ${Math.round(m.score*100)}%</label>`;
+  return `<div class="imr"><span class="bd2" style="--kc:var(--ko)">${esc(s.t)}</span><span>${esc(s.x)}</span>${ck}</div>`}).join('');
+ box.innerHTML=`<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">${hs}</div>${rows||'<div class="empty">لم يُتعرَّف على أسئلة. تأكد أن النص يحوي ترقيم الأسئلة (1) 2) ...) وصحّحه.</div>'}`;$('#imr').hidden=false}
+function impAnalyze(){const t=$('#imt').value.trim();if(!t){alert('أضف صورة أو ملفاً أو الصق النص أولاً.');return}IMP=makeDraft(t);renderImp();$('#imr').scrollIntoView({behavior:'smooth'})}
+function impCreate(){if(!IMP)return;const ex=finalizeDraft(IMP);save();const base=S||normS(DEF());
+ const data=normS({v:2,h:Object.assign({},base.h,IMP.h,{date:'',datetxt:'',hadj:'0'}),s:JSON.parse(JSON.stringify(base.s)),ex}),id=uid(),idx=getIdx();
+ wj('exam_'+id,dataOf(data));idx.push(Object.assign({id,name:'',ts:Date.now()},metaOf(data)));wj(LK,idx);loadExam(id);go('ed');toast('أُنشئت مسودة من الورقة — راجع الأسئلة والنقاط')}
+document.addEventListener('change',e=>{const t=e.target;if(!t)return;if(t.id=='imf'&&t.files&&t.files.length){readFiles([...t.files]);t.value='';return}
+ if(t.closest&&t.closest('.imu')&&IMP){IMP.use[t.dataset.i]=t.checked}});
+
 function initLib(){migrateLegacy();const idx=getIdx();let id=localStorage.getItem(AK);
  if(!(id&&rj('exam_'+id))){const last=idx.slice().sort((a,b)=>b.ts-a.ts).find(e=>rj('exam_'+e.id));id=last?last.id:null}
  if(id){S=applyDev(normS(rj('exam_'+id)));ACTID=id}else{S=applyDev(normS(DEF()));ACTID=uid()}
@@ -695,6 +859,9 @@ document.addEventListener('click',e=>{
  else if(a=='sigdel'){S.s.sigimg='';if(S.s.sig=='img')S.s.sig='text';ed();upd()}
  else if(a=='home')goHome()
  else if(a=='newx')go('new')
+ else if(a=='impgo')go('imp')
+ else if(a=='impan')impAnalyze()
+ else if(a=='impmk')impCreate()
  else if(a=='open')openExam(d.id)
  else if(a=='dup')dupExam(d.id)
  else if(a=='del')delExam(d.id)
@@ -726,8 +893,8 @@ document.addEventListener('click',e=>{
  else if(a=='delQ'){S.ex[d.e].q.splice(d.q,1);ed();upd()}
 });
 addEventListener('resize',fit);
-const VT={'set-head':'إعدادات الترويسة','set-design':'تنسيق الصفحة','new':'امتحان / فرض جديد'};let SY=0;
-function go(v,push=true){if(push&&document.body.dataset.v==v)return;document.querySelectorAll('.nav button[data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v==v));if(document.body.dataset.v=='ed'&&v!='ed')SY=window.scrollY;document.body.dataset.v=v;const t=$('#stitle');if(t)t.textContent=VT[v]||'';if(v=='pv')pv();if(v=='home')renderHome();if(v=='new')prepNew();window.scrollTo(0,v=='ed'?SY:0);if(push&&v!='home'){try{const dd=((history.state&&history.state.d)||0)+1;history.pushState({v,d:dd},'')}catch(x){}}}
+const VT={'set-head':'إعدادات الترويسة','set-design':'تنسيق الصفحة','new':'امتحان / فرض جديد','imp':'نسخ ورقة امتحان'};let SY=0;
+function go(v,push=true){if(push&&document.body.dataset.v==v)return;document.querySelectorAll('.nav button[data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v==v));if(document.body.dataset.v=='ed'&&v!='ed')SY=window.scrollY;document.body.dataset.v=v;const t=$('#stitle');if(t)t.textContent=VT[v]||'';if(v=='pv')pv();if(v=='home')renderHome();if(v=='new')prepNew();if(v=='imp')prepImp();window.scrollTo(0,v=='ed'?SY:0);if(push&&v!='home'){try{const dd=((history.state&&history.state.d)||0)+1;history.pushState({v,d:dd},'')}catch(x){}}}
 addEventListener('popstate',e=>go((e.state&&e.state.v)||'home',false));
 try{history.replaceState({v:'home',d:0},'')}catch(x){}
 function goHome(){const d=(history.state&&history.state.d)||0;if(d>0){try{history.go(-d);return}catch(x){}}go('home',false)}

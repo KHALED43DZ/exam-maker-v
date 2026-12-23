@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="حجم الخط">
+<title>حجم الخط</title>
+<style>.stroke{fill:none;stroke:#286B5B;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#8A9994;stroke-width:4;stroke-linecap:round}</style>
+<rect x="5" y="5" width="118" height="118" rx="30" fill="#F0F3F1"/>
+
+<path d="M24 96 51 29h13l27 67M35 72h50" fill="none" stroke="#6F817B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M94 34h19M103 25v18" stroke="#8A9994" stroke-width="5" stroke-linecap="round"/>
+
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="المدة">
+<title>المدة</title>
+<style>.stroke{fill:none;stroke:#286B5B;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#8A9994;stroke-width:4;stroke-linecap:round}</style>
+<rect x="5" y="5" width="118" height="118" rx="30" fill="#F0F3F1"/>
+
+<circle cx="64" cy="68" r="36" fill="#fff" stroke="#8A9994" stroke-width="5"/>
+<path d="M54 19h20M64 19v12M91 39l8-8" stroke="#8A9994" stroke-width="5" stroke-linecap="round"/>
+<path d="M64 44v25l17 10" fill="none" stroke="#6F817B" stroke-width="6" stroke-linecap="round"/>
+
+</svg>

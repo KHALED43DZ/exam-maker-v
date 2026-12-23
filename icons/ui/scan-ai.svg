@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="مسح ورقة بالذكاء الاصطناعي">
+<title>مسح ورقة بالذكاء الاصطناعي</title>
+<style>.stroke{fill:none;stroke:#286B5B;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#8A9994;stroke-width:4;stroke-linecap:round}</style>
+<rect x="5" y="5" width="118" height="118" rx="30" fill="#EEE9F7"/><ellipse cx="65" cy="113" rx="30" ry="4" fill="#41534F" opacity=".07"/>
+
+<rect x="24" y="25" width="80" height="78" rx="10" fill="#fff" stroke="#9586BD" stroke-width="5"/>
+<path d="M39 45h50M39 59h34M39 73h43" stroke="#C8BEDF" stroke-width="5" stroke-linecap="round"/>
+<path d="M19 43V31q0-8 8-8h12M109 43V31q0-8-8-8H89M19 85v10q0 8 8 8h12M109 85v10q0 8-8 8H89" fill="none" stroke="#6F91C7" stroke-width="5" stroke-linecap="round"/>
+<path d="m87 79 4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1Z" fill="#D6A451"/>
+
+</svg>

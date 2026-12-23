@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="النص العربي">
+<title>النص العربي</title>
+<style>.stroke{fill:none;stroke:#286B5B;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#8A9994;stroke-width:4;stroke-linecap:round}</style>
+<rect x="5" y="5" width="118" height="118" rx="30" fill="#F0F3F1"/>
+
+<rect x="18" y="23" width="92" height="82" rx="9" fill="#fff" stroke="#8A9994" stroke-width="5"/>
+<path d="M38 48h54M52 64h40M31 81h61" stroke="#8A9994" stroke-width="6" stroke-linecap="round"/>
+<circle cx="34" cy="64" r="3" fill="#8A9994"/><circle cx="95" cy="81" r="3" fill="#8A9994"/>
+
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="المادة">
+<title>المادة</title>
+<style>.stroke{fill:none;stroke:#286B5B;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#8A9994;stroke-width:4;stroke-linecap:round}</style>
+<rect x="5" y="5" width="118" height="118" rx="30" fill="#F0F3F1"/>
+
+<path d="M22 31q21-10 42 3 21-13 42-3v68q-21-10-42 3-21-13-42-3V31Z" fill="#fff" stroke="#8A9994" stroke-width="5" stroke-linejoin="round"/>
+<path d="M64 35v65M34 48q12-4 22 2M34 64q12-4 22 2M75 50q10-5 19-2M75 66q10-5 19-2" stroke="#B7C4BE" stroke-width="4" stroke-linecap="round"/>
+
+</svg>

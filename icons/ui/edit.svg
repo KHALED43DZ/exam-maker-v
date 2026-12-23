@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="تعديل">
+<title>تعديل</title>
+<style>.stroke{fill:none;stroke:#286B5B;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#8A9994;stroke-width:4;stroke-linecap:round}</style>
+<rect x="5" y="5" width="118" height="118" rx="30" fill="#F0F3F1"/>
+
+<path d="m25 88 5-23 48-48q7-7 14 0l9 9q7 7 0 14L53 86l-28 9Z" fill="#fff" stroke="#8A9994" stroke-width="5" stroke-linejoin="round"/>
+<path d="m70 26 31 31M25 88l28-2" stroke="#A8B6B0" stroke-width="5"/>
+
+</svg>

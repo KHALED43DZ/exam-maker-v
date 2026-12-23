@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="الأسئلة">
+<title>الأسئلة</title>
+<style>.stroke{fill:none;stroke:#286B5B;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#8A9994;stroke-width:4;stroke-linecap:round}</style>
+<rect x="5" y="5" width="118" height="118" rx="30" fill="#DCEFE7"/><ellipse cx="65" cy="113" rx="30" ry="4" fill="#41534F" opacity=".07"/>
+
+<path d="M29 20h56l15 16v65q0 7-7 7H29q-7 0-7-7V27q0-7 7-7Z" fill="#fff" stroke="#4F9B83" stroke-width="5"/>
+<path d="M85 21v17h15" fill="#DCEFE7" stroke="#4F9B83" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="42" cy="57" r="5" fill="#D6A451"/><path d="M55 57h29M37 76h47M37 90h34" stroke="#A7C8B9" stroke-width="5" stroke-linecap="round"/>
+
+</svg>

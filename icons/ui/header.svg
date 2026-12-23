@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="الترويسة">
+<title>الترويسة</title>
+<style>.stroke{fill:none;stroke:#286B5B;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#8A9994;stroke-width:4;stroke-linecap:round}</style>
+<rect x="5" y="5" width="118" height="118" rx="30" fill="#F0F3F1"/>
+
+<rect x="22" y="25" width="84" height="78" rx="8" fill="#fff" stroke="#8A9994" stroke-width="5"/>
+<path d="M23 49h82" stroke="#AEBBB6" stroke-width="5"/>
+<path d="M34 38h24M77 38h17" stroke="#8A9994" stroke-width="4" stroke-linecap="round"/>
+<path d="M35 64h58M35 77h44M35 90h50" stroke="#D0D9D5" stroke-width="4" stroke-linecap="round"/>
+
+</svg>

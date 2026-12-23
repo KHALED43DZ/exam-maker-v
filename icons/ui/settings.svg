@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="الإعدادات">
+<title>الإعدادات</title>
+<style>.stroke{fill:none;stroke:#286B5B;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#8A9994;stroke-width:4;stroke-linecap:round}</style>
+<rect x="5" y="5" width="118" height="118" rx="30" fill="#F0F3F1"/>
+
+<path d="M64 22v10m0 64v10M22 64h10m64 0h10M34 34l7 7m46 46 7 7m0-60-7 7m-46 46-7 7" class="thin"/>
+<circle cx="64" cy="64" r="31" fill="#fff" stroke="#8A9994" stroke-width="5"/>
+<circle cx="64" cy="64" r="13" fill="#F0F3F1" stroke="#8A9994" stroke-width="5"/>
+
+</svg>

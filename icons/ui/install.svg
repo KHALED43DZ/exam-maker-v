@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="تثبيت التطبيق">
+<title>تثبيت التطبيق</title>
+<style>.stroke{fill:none;stroke:#286B5B;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#8A9994;stroke-width:4;stroke-linecap:round}</style>
+<rect x="5" y="5" width="118" height="118" rx="30" fill="#DDEFF0"/><ellipse cx="65" cy="113" rx="30" ry="4" fill="#41534F" opacity=".07"/>
+
+<rect x="37" y="17" width="54" height="92" rx="12" fill="#fff" stroke="#5D9FA4" stroke-width="5"/>
+<path d="M53 29h22" stroke="#A6CFD0" stroke-width="4" stroke-linecap="round"/>
+<circle cx="64" cy="96" r="4" fill="#5D9FA4"/>
+<path d="M64 43v34m-13-13 13 13 13-13" fill="none" stroke="#4F9B83" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+</svg>

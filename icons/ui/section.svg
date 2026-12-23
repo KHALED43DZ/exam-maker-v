@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="قسم">
+<title>قسم</title>
+<style>.stroke{fill:none;stroke:#286B5B;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#8A9994;stroke-width:4;stroke-linecap:round}</style>
+<rect x="5" y="5" width="118" height="118" rx="30" fill="#F0F3F1"/>
+
+<rect x="22" y="23" width="84" height="82" rx="9" fill="#fff" stroke="#8A9994" stroke-width="5"/>
+<path d="M22 48h84M48 48v57M61 65h29M61 82h29" stroke="#AEBBB6" stroke-width="5" stroke-linecap="round"/>
+
+</svg>

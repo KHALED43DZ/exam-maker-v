@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="ورقة الامتحان">
+<title>ورقة الامتحان</title>
+<style>.stroke{fill:none;stroke:#286B5B;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#8A9994;stroke-width:4;stroke-linecap:round}</style>
+<rect x="5" y="5" width="118" height="118" rx="30" fill="#F0F3F1"/>
+
+<path d="M31 16h50l17 17v74q0 6-7 6H31q-7 0-7-7V23q0-7 7-7Z" fill="#fff" stroke="#8A9994" stroke-width="5"/>
+<path d="M81 17v18h17M40 52h42M40 67h42M40 82h32" stroke="#B7C4BE" stroke-width="5" stroke-linecap="round"/>
+
+</svg>

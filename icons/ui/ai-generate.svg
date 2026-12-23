@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="التوليد بالذكاء الاصطناعي">
+<title>التوليد بالذكاء الاصطناعي</title>
+<style>.stroke{fill:none;stroke:#286B5B;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.thin{fill:none;stroke:#8A9994;stroke-width:4;stroke-linecap:round}</style>
+<rect x="5" y="5" width="118" height="118" rx="30" fill="#E4ECFA"/><ellipse cx="65" cy="113" rx="30" ry="4" fill="#41534F" opacity=".07"/>
+
+<path d="M29 26h53q8 0 8 8v60q0 8-8 8H29q-8 0-8-8V34q0-8 8-8Z" fill="#fff" stroke="#6F91C7" stroke-width="5"/>
+<path d="M37 45h35M37 59h28M37 73h33" stroke="#B6C9E7" stroke-width="5" stroke-linecap="round"/>
+<path d="m95 26 5 13 13 5-13 5-5 13-5-13-13-5 13-5Z" fill="#D6A451"/>
+<path d="m98 74 4 9 9 4-9 4-4 9-4-9-9-4 9-4Z" fill="#9586BD"/>
+
+</svg>
